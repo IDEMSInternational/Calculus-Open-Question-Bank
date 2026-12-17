@@ -22,3 +22,13 @@ FEEDBACK (negotiable): Part 9: the branch for diff(w,t) is the value 0. Replace 
 PRT/QTEST SUGGESTIONS: A test with every part's model answer expecting full marks, and a test with 0 in parts 9 and 10 expecting the hint branch.
 ```
 
+## Entry 2 — author · build round 1 (2026-12-17T11:43:49)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 2 attempt(s).
+Retriever gave the Author: Authoring/Potential_response_trees.md, Authoring/Answer_Tests/Grading_recipes.md, STACK_question_admin/Testing.md, Authoring/Feedback.md, Authoring/Variables.md, Authoring/Answer_Tests/Equivalence.md
+```
+
