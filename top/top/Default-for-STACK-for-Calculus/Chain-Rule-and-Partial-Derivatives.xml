@@ -1,18 +1,18 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <quiz>
-  <question type="stack">
-    <name>
-      <text>Chain Rule and Partial Derivatives</text>
-    </name>
-    <questiontext format="moodle_auto_format">
-      <text><![CDATA[<p>Given the following information</p>
+<question type="stack">
+<name>
+<text>Chain Rule and Partial Derivatives</text>
+</name>
+<questiontext format="html">
+<text><![CDATA[<p>Given the following information</p>
 <p>\(\displaystyle  w={@func_w@}\)</p>
 <p>\(\displaystyle  x={@func_x@}\)</p>
 <p>\(\displaystyle  y={@func_y@}\)</p>
 <p>\(\displaystyle  z={@func_z@}\)</p>
 <p>\(\displaystyle  p={@func_p@}\)</p>
-<p> We can use Chain Rule to determine \( \displaystyle \frac{\partial{w}}{\partial{t}}\) and  \( \displaystyle \frac{\partial{w}}{\partial{s}}\) as follows; </p>
-<p>First, let's find:</p>
+<p>We can use the chain rule to determine \( \displaystyle \frac{\partial{w}}{\partial{t}}\) and \( \displaystyle \frac{\partial{w}}{\partial{s}}\) as follows.</p>
+<p>First, find:</p>
 <p>\(\displaystyle \frac{\partial{w}}{\partial{x}}=\) [[input:ans1]] [[validation:ans1]] [[feedback:prt1]] </p>
 <p>\(\displaystyle\frac{\partial{x}}{\partial{p}}= \) [[input:ans2]] [[validation:ans2]] [[feedback:prt2]] </p>
 <p>\(\displaystyle \frac{\partial{p}}{\partial{t}}= \) [[input:ans3]] [[validation:ans3]] [[feedback:prt3]] </p>
@@ -21,787 +21,728 @@
 <p>\(\displaystyle \frac{\partial{y}}{\partial{t}}= \) [[input:ans6]] [[validation:ans6]] [[feedback:prt6]] </p>
 <p>\(\displaystyle \frac{\partial{w}}{\partial{z}}=\) [[input:ans7]] [[validation:ans7]] [[feedback:prt7]] </p>
 <p>\(\displaystyle \frac{\partial{z}}{\partial{t}}= \) [[input:ans8]] [[validation:ans8]] [[feedback:prt8]] </p>
-<p> Then substitute them in the formulas below,</p>
-<p>\(\displaystyle \frac{\partial{w}}{\partial{t}} = \frac{\partial{w}}{\partial{x}}\frac{\partial{x}}{\partial{p}}\frac{d{p}}{d{t}}+ \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{p}}\frac{d{p}}{d{t}}+  \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{t}}+ \frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{t}}\)</p>
-<p>\( \qquad =\)  [[input:ans9]] [[validation:ans9]] [[feedback:prt9]] </p>
+<p>Then substitute them in the chain rule formulas below.</p>
+<p>\(\displaystyle \frac{\partial{w}}{\partial{t}} = \frac{\partial{w}}{\partial{x}}\frac{\partial{x}}{\partial{p}}\frac{\partial{p}}{\partial{t}}+ \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{p}}\frac{\partial{p}}{\partial{t}}+ \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{t}}+ \frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{t}}\)</p>
+<p>\( \qquad =\) [[input:ans9]] [[validation:ans9]] [[feedback:prt9]] </p>
 <br>
 <p>\(\displaystyle \frac{\partial{w}}{\partial{s}}= \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{s}}+\frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{s}}\)</p>
-<p>\(\qquad =\)  [[input:ans10]] [[validation:ans10]] [[feedback:prt10]] </p>]]></text>
-    </questiontext>
-    <generalfeedback format="moodle_auto_format">
-      <text><![CDATA[<p><b><h3>Worked solution</h3></b></p>
-<p> We need to compute the partial derivates of the following functions as shown,</p>
-\(\displaystyle \frac{\partial{w}}{\partial{x}}= {@diff_wx@}\)
-\(\displaystyle\frac{\partial{x}}{\partial{p}}= {@diff_xp@}\)
-\(\displaystyle \frac{\partial{p}}{\partial{t}}= {@diff_pt@}\)
-\(\displaystyle \frac{\partial{w}}{\partial{y}}= {@diff_wy@}\)
-\(\displaystyle \frac{\partial{y}}{\partial{p}}= {@diff_yp@}\)
-\(\displaystyle \frac{\partial{y}}{\partial{t}}= {@diff_yt@}\)
-\(\displaystyle \frac{\partial{w}}{\partial{z}}= {@diff_wz@}\)
-\(\displaystyle \frac{\partial{z}}{\partial{t}}= {@diff_zt@}\)
-<p> Then substitute them in the formulas below,</p>
-
-
-\(\displaystyle 
-\begin{align}
-\displaystyle \frac{\partial{w}}{\partial{t}} & = \displaystyle \frac{\partial{w}}{\partial{x}}\frac{\partial{x}}{\partial{p}}\frac{\partial{p}}{\partial{t}}+ \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{p}}\frac{\partial{p}}{\partial{t}}+  \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{t}}+ \frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{t}}\\
-& = \displaystyle {@ta1@}
-\end{align}
-\) </p>
-<br>
-<p>
-\(\displaystyle 
-\begin{align} 
-\displaystyle \frac{\partial{w}}{\partial{s}} & = \displaystyle  \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{s}}+\frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{s}} \\
-& = \displaystyle {@ta2@}
-\end{align}\)</p>]]></text>
-    </generalfeedback>
-    <defaultgrade>1</defaultgrade>
-    <penalty>0.1</penalty>
-    <hidden>0</hidden>
-    <idnumber/>
-    <stackversion>
-      <text>2023060500</text>
-    </stackversion>
-    <questionvariables>
-      <text>/*Question variables*/
-aa:rand_with_prohib(-5,5,[0]);
+<p>\(\qquad =\) [[input:ans10]] [[validation:ans10]] [[feedback:prt10]] </p>]]></text>
+</questiontext>
+<questionvariables>
+<text>aa:rand(3)+2;
 bb:rand_with_prohib(-5,5,[0]);
 cc:rand_with_prohib(-5,5,[0]);
-dd:rand_with_prohib(-5,5,[0]);
-ee:rand_with_prohib(-5,5,[0]);
-
-/*Question func*/
+dd:rand_with_prohib(-5,5,[0,aa,bb]);
+ee:rand_with_prohib(-5,5,[0,aa,bb]);
 func_w:sqrt(x^aa+y^aa)+bb*z/y;
 func_x:sin(cc*p);
 func_y:bb*p+dd*t-ee*s;
 func_z:t^dd/(s^aa);
 func_p:bb-aa*t;
+dwx:diff(func_w,x);
+dxp:diff(func_x,p);
+dpt:diff(func_p,t);
+dwy:diff(func_w,y);
+dyp:diff(func_y,p);
+dwz:diff(func_w,z);
+dyt:diff(func_y,t);
+dzt:diff(func_z,t);
+dys:diff(func_y,s);
+dzs:diff(func_z,s);
+ta1:dwx*dxp*dpt+dwy*dyp*dpt+dwy*dyt+dwz*dzt;
+ta2:dwy*dys+dwz*dzs;</text>
+</questionvariables>
+<generalfeedback format="html">
+<text><![CDATA[<p><b>Worked solution</b></p>
+<p>We use the chain rule. First compute the elementary partial derivatives:</p>
+<p>\(\displaystyle \frac{\partial{w}}{\partial{x}}= {@dwx@}\)</p>
+<p>\(\displaystyle\frac{\partial{x}}{\partial{p}}= {@dxp@}\)</p>
+<p>\(\displaystyle \frac{\partial{p}}{\partial{t}}= {@dpt@}\)</p>
+<p>\(\displaystyle \frac{\partial{w}}{\partial{y}}= {@dwy@}\)</p>
+<p>\(\displaystyle \frac{\partial{y}}{\partial{p}}= {@dyp@}\)</p>
+<p>\(\displaystyle \frac{\partial{y}}{\partial{t}}= {@dyt@}\)</p>
+<p>\(\displaystyle \frac{\partial{w}}{\partial{z}}= {@dwz@}\)</p>
+<p>\(\displaystyle \frac{\partial{z}}{\partial{t}}= {@dzt@}\)</p>
+<p>Then substitute them in the chain rule formulas:</p>
+<p>\(\displaystyle \frac{\partial{w}}{\partial{t}} = \frac{\partial{w}}{\partial{x}}\frac{\partial{x}}{\partial{p}}\frac{\partial{p}}{\partial{t}}+ \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{p}}\frac{\partial{p}}{\partial{t}}+ \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{t}}+ \frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{t}} = {@ta1@}\)</p>
+<p>\(\displaystyle \frac{\partial{w}}{\partial{s}} = \frac{\partial{w}}{\partial{y}}\frac{\partial{y}}{\partial{s}}+\frac{\partial{w}}{\partial{z}}\frac{\partial{z}}{\partial{s}} = {@ta2@}\)</p>]]></text>
+</generalfeedback>
+<questionnote format="moodle_auto_format">
+<text><![CDATA[<p>\(w={@func_w@}\); \(x={@func_x@}\); \(y={@func_y@}\); \(z={@func_z@}\); \(p={@func_p@}\).</p>]]></text>
+</questionnote>
+<penalty>0.1</penalty>
+<input>
+<name>ans1</name>
+<type>algebraic</type>
+<tans>dwx</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans2</name>
+<type>algebraic</type>
+<tans>dxp</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans3</name>
+<type>algebraic</type>
+<tans>dpt</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans4</name>
+<type>algebraic</type>
+<tans>dwy</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans5</name>
+<type>algebraic</type>
+<tans>dyp</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans6</name>
+<type>algebraic</type>
+<tans>dyt</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans7</name>
+<type>algebraic</type>
+<tans>dwz</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans8</name>
+<type>algebraic</type>
+<tans>dzt</tans>
+<boxsize>15</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans9</name>
+<type>algebraic</type>
+<tans>ta1</tans>
+<boxsize>35</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<input>
+<name>ans10</name>
+<type>algebraic</type>
+<tans>ta2</tans>
+<boxsize>35</boxsize>
+<forbidwords>diff</forbidwords>
+<insertstars>1</insertstars>
+<strictsyntax>1</strictsyntax>
+<syntaxhint></syntaxhint>
+<syntaxattribute>0</syntaxattribute>
+<allowwords></allowwords>
+<forbidfloat>1</forbidfloat>
+<requirelowestterms>0</requirelowestterms>
+<checkanswertype>0</checkanswertype>
+<mustverify>1</mustverify>
+<showvalidation>1</showvalidation>
+<options></options>
+</input>
+<prt>
+  <name>prt1</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>m1:2*dwx</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>w_x correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>dwx</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-1-T</trueanswernote>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>factor 1/2 forgotten</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>m1</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Remember the chain rule for the square root: the derivative of \(\sqrt{u}\) is \(\frac{1}{2\sqrt{u}}\), so a factor \(\frac12\) is needed.</p>]]></text>
+    </truefeedback>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt1-2-F</falseanswernote>
+  </node>
+</prt>
 
+<prt>
+  <name>prt2</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>m2:cos(cc*p)</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>x_p correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans2</sans>
+    <tans>dxp</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt2-1-T</trueanswernote>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt2-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>factor cc missing</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans2</sans>
+    <tans>m2</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt2-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Differentiating \(\sin(cp)\) also needs the inner derivative: multiply \(\cos(cp)\) by the constant \(c\).</p>]]></text>
+    </truefeedback>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt2-2-F</falseanswernote>
+  </node>
+</prt>
 
-/*Worked Soln variables*/
-diff_wx:diff(func_w,x);diff_xp:diff(func_x,p);diff_pt:diff(func_p,t);
-diff_wy:diff(func_w,y); diff_yp:diff(func_y,p);
-diff_wz:diff(func_w,z);diff_yt:diff(func_y,t);
-diff_zt:diff(func_z,t);
-diff_ys:diff(func_y,s);
-diff_zs:diff(func_z,s);
+<prt>
+  <name>prt3</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>p_t correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans3</sans>
+    <tans>dpt</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt3-1-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt3-1-F</falseanswernote>
+  </node>
+</prt>
 
+<prt>
+  <name>prt4</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>w_y correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans4</sans>
+    <tans>dwy</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt4-1-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt4-1-F</falseanswernote>
+  </node>
+</prt>
 
-ta1:diff_wx*diff_xp*diff_pt+ diff_wy*diff_yp*diff_wy+ diff_wy*diff_yt+ diff_wz*diff_zt;
+<prt>
+  <name>prt5</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>y_p correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans5</sans>
+    <tans>dyp</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt5-1-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt5-1-F</falseanswernote>
+  </node>
+</prt>
 
-ta2:diff_wy*diff_ys+diff_wz*diff_zs;</text>
-    </questionvariables>
-    <specificfeedback format="html">
-      <text/>
+<prt>
+  <name>prt6</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>y_t correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans6</sans>
+    <tans>dyt</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt6-1-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt6-1-F</falseanswernote>
+  </node>
+</prt>
+
+<prt>
+  <name>prt7</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>w_z correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans7</sans>
+    <tans>dwz</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt7-1-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt7-1-F</falseanswernote>
+  </node>
+</prt>
+
+<prt>
+  <name>prt8</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>z_t correct</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans8</sans>
+    <tans>dzt</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt8-1-T</trueanswernote>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt8-1-F</falseanswernote>
+  </node>
+</prt>
+
+<prt>
+  <name>prt9</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>ft9:ans1*ans2*ans3+ans4*ans5*ans3+ans4*ans6+ans7*ans8
+ok9:algebraic_equivalence(ans9,ta1) or algebraic_equivalence(ans9,ft9)
+mx9:dwx*dxp+dwy*dyp*dpt+dwy*dyt+dwz*dzt
+my9:dwx*dxp*dpt+dwy*dyp+dwy*dyt+dwz*dzt
+md9:dwx*dxp*dpt+dwy*dyp*dpt+dwz*dzt</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>correct or follow-through</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ok9</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt9-1-T</trueanswernote>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt9-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>answer zero</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans9</sans>
+    <tans>0</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt9-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>\(w\) does not contain \(t\) directly, but it depends on \(t\) through \(x\), \(y\), \(z\) and \(p\). Use the chain rule formula shown above.</p>]]></text>
+    </truefeedback>
+    <falsenextnode>2</falsenextnode>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt9-2-F</falseanswernote>
+  </node>
+  <node>
+    <name>2</name>
+    <description>factor dp/dt missing in x term</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans9</sans>
+    <tans>mx9</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt9-3-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>The first term needs the factor \(\frac{\partial p}{\partial t}\): \(x\) depends on \(t\) through \(p\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>3</falsenextnode>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt9-3-F</falseanswernote>
+  </node>
+  <node>
+    <name>3</name>
+    <description>factor dp/dt missing in y term</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans9</sans>
+    <tans>my9</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt9-4-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>The second term needs the factor \(\frac{\partial p}{\partial t}\): \(\frac{\partial w}{\partial y}\frac{\partial y}{\partial p}\frac{\partial p}{\partial t}\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>4</falsenextnode>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt9-4-F</falseanswernote>
+  </node>
+  <node>
+    <name>4</name>
+    <description>dropped w_y y_t term</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans9</sans>
+    <tans>md9</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt9-5-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>You have left out the term \(\frac{\partial w}{\partial y}\frac{\partial y}{\partial t}\), since \(y\) also depends on \(t\) directly.</p>]]></text>
+    </truefeedback>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt9-5-F</falseanswernote>
+  </node>
+</prt>
+
+<prt>
+  <name>prt10</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>ft10:ans4*dys+ans7*dzs
+ok10:algebraic_equivalence(ans10,ta2) or algebraic_equivalence(ans10,ft10)</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>correct or follow-through</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ok10</sans>
+    <tans>true</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt10-1-T</trueanswernote>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt10-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>answer zero</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans10</sans>
+    <tans>0</tans>
+    <quiet>0</quiet>
+    <truescoremode>+</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt10-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>\(w\) depends on \(s\) through \(y\) and \(z\). Use the chain rule formula shown above.</p>]]></text>
+    </truefeedback>
+    <falsescoremode>-</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt10-2-F</falseanswernote>
+  </node>
+</prt>
+<defaultgrade>1</defaultgrade>
+<hidden>0</hidden>
+<idnumber />
+<stackversion>
+      <text>2023060500</text>
+    </stackversion>
+<specificfeedback format="html">
+      <text />
     </specificfeedback>
-    <questionnote format="moodle_auto_format">
-      <text><![CDATA[<p>\(\displaystyle  w={@func_w@}\); \(\displaystyle  x={@func_x@}\); \(\displaystyle  y={@func_y@}\); \(\displaystyle  z={@func_z@} \); \(\displaystyle  p={@func_p@}\).</p>
-<p> \( \displaystyle \frac{\partial{w}}{\partial{t}} =  \displaystyle {@ta1@}\)</p>
-<p> \( \displaystyle \frac{\partial{w}}{\partial{s}} =  \displaystyle {@ta2@} \)</p>]]></text>
-    </questionnote>
-    <questiondescription format="moodle_auto_format">
-      <text><![CDATA[<p id="author">Emmaculate Odhiambo</p>
-<p id="concept">NA</p>
-<p id="reviewer">Godfrey Wabwire</p>
-<p id="reviewer">Salvatore Mercuri</p>
-<p id="description">Compute the partial derivatives \(\frac{{\partial w}}{{\partial t}}\) and \(\frac{{\partial w}}{{\partial s}}\) using the chain rule for the given functions \(w\), \(x\), \(y\), \(z\), and \(p\).</p>]]></text>
+<questiondescription format="moodle_auto_format">
+      <text>&lt;p id="author"&gt;Emmaculate Odhiambo&lt;/p&gt;
+&lt;p id="concept"&gt;NA&lt;/p&gt;
+&lt;p id="reviewer"&gt;Godfrey Wabwire&lt;/p&gt;
+&lt;p id="reviewer"&gt;Salvatore Mercuri&lt;/p&gt;
+&lt;p id="description"&gt;Compute the partial derivatives \(\frac{{\partial w}}{{\partial t}}\) and \(\frac{{\partial w}}{{\partial s}}\) using the chain rule for the given functions \(w\), \(x\), \(y\), \(z\), and \(p\).&lt;/p&gt;</text>
     </questiondescription>
-    <questionsimplify>1</questionsimplify>
-    <assumepositive>0</assumepositive>
-    <assumereal>0</assumereal>
-    <prtcorrect format="html">
-      <text><![CDATA[<span style="font-size: 1.5em; color:green;"><i class="fa fa-check"></i></span> Correct answer, well done.]]></text>
+<questionsimplify>1</questionsimplify>
+<assumepositive>0</assumepositive>
+<assumereal>0</assumereal>
+<prtcorrect format="html">
+      <text>&lt;span style="font-size: 1.5em; color:green;"&gt;&lt;i class="fa fa-check"&gt;&lt;/i&gt;&lt;/span&gt; Correct answer, well done.</text>
     </prtcorrect>
-    <prtpartiallycorrect format="html">
-      <text><![CDATA[<span style="font-size: 1.5em; color:orange;"><i class="fa fa-adjust"></i></span> Your answer is partially correct.]]></text>
+<prtpartiallycorrect format="html">
+      <text>&lt;span style="font-size: 1.5em; color:orange;"&gt;&lt;i class="fa fa-adjust"&gt;&lt;/i&gt;&lt;/span&gt; Your answer is partially correct.</text>
     </prtpartiallycorrect>
-    <prtincorrect format="html">
-      <text><![CDATA[<span style="font-size: 1.5em; color:red;"><i class="fa fa-times"></i></span> Incorrect answer.]]></text>
+<prtincorrect format="html">
+      <text>&lt;span style="font-size: 1.5em; color:red;"&gt;&lt;i class="fa fa-times"&gt;&lt;/i&gt;&lt;/span&gt; Incorrect answer.</text>
     </prtincorrect>
-    <decimals>.</decimals>
-    <scientificnotation>*10</scientificnotation>
-    <multiplicationsign>dot</multiplicationsign>
-    <sqrtsign>1</sqrtsign>
-    <complexno>i</complexno>
-    <inversetrig>cos-1</inversetrig>
-    <logicsymbol>lang</logicsymbol>
-    <matrixparens>[</matrixparens>
-    <isbroken>0</isbroken>
-    <variantsselectionseed/>
-    <input>
-      <name>ans1</name>
-      <type>algebraic</type>
-      <tans>diff_wx</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans10</name>
-      <type>algebraic</type>
-      <tans>ta2</tans>
-      <boxsize>35</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans2</name>
-      <type>algebraic</type>
-      <tans>diff_xp</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans3</name>
-      <type>algebraic</type>
-      <tans>diff_pt</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans4</name>
-      <type>algebraic</type>
-      <tans>diff_wy</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans5</name>
-      <type>algebraic</type>
-      <tans>diff_yp</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans6</name>
-      <type>algebraic</type>
-      <tans>diff_yt</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans7</name>
-      <type>algebraic</type>
-      <tans>diff_wz</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans8</name>
-      <type>algebraic</type>
-      <tans>diff_zt</tans>
-      <boxsize>15</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <input>
-      <name>ans9</name>
-      <type>algebraic</type>
-      <tans>ta1</tans>
-      <boxsize>35</boxsize>
-      <strictsyntax>1</strictsyntax>
-      <insertstars>0</insertstars>
-      <syntaxhint/>
-      <syntaxattribute>0</syntaxattribute>
-      <forbidwords/>
-      <allowwords/>
-      <forbidfloat>1</forbidfloat>
-      <requirelowestterms>0</requirelowestterms>
-      <checkanswertype>0</checkanswertype>
-      <mustverify>1</mustverify>
-      <showvalidation>3</showvalidation>
-      <options/>
-    </input>
-    <prt>
-      <name>prt1</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of w with respect to x</description>
-        <answertest>Diff</answertest>
-        <sans>ans1</sans>
-        <tans>diff_wx</tans>
-        <testoptions>w,x</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt1-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt1-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt10</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text>/*node1: checking for correct answer ta2*/
-/*node2: Computing the derivative of func w wrt to s and for going the other functions*/
-mistake1b:diff(func_w,s)</text>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>Checks for correct answer</description>
-        <answertest>Diff</answertest>
-        <sans>ans10</sans>
-        <tans>ta2</tans>
-        <testoptions>x,y,z,p</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt10-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>1</falsenextnode>
-        <falseanswernote>prt10-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-      <node>
-        <name>1</name>
-        <description>Computing the derivative of func w wrt to s and for going the other functions</description>
-        <answertest>AlgEquiv</answertest>
-        <sans>ans10</sans>
-        <tans>mistake1b</tans>
-        <testoptions/>
-        <quiet>0</quiet>
-        <truescoremode>+</truescoremode>
-        <truescore>0</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt10-2-T</trueanswernote>
-        <truefeedback format="html">
-          <text><![CDATA[<p>You have differentiated \(w\) with respect to \(s\) however you should have find the sum of the partial derivatives.<p>]]></text>
-        </truefeedback>
-        <falsescoremode>-</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt10-2-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt2</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of x with respect to p</description>
-        <answertest>Diff</answertest>
-        <sans>ans2</sans>
-        <tans>diff_xp</tans>
-        <testoptions>x,p</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt2-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt2-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt3</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of p with respect to t</description>
-        <answertest>Diff</answertest>
-        <sans>ans3</sans>
-        <tans>diff_pt</tans>
-        <testoptions>p,t</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt3-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt3-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt4</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of w with respect to y</description>
-        <answertest>Diff</answertest>
-        <sans>ans4</sans>
-        <tans>diff_wy</tans>
-        <testoptions>w,y</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt4-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt4-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt5</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of y with respect to p</description>
-        <answertest>Diff</answertest>
-        <sans>ans5</sans>
-        <tans>diff_yp</tans>
-        <testoptions>y,p</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt5-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt5-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt6</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of y with respect to t</description>
-        <answertest>Diff</answertest>
-        <sans>ans6</sans>
-        <tans>diff_yt</tans>
-        <testoptions>y,t</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt6-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt6-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt7</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of w with respect to z</description>
-        <answertest>Diff</answertest>
-        <sans>ans7</sans>
-        <tans>diff_wz</tans>
-        <testoptions>w,z</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt7-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt7-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt8</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checking for correct partial derivative of z with respect to t</description>
-        <answertest>Diff</answertest>
-        <sans>ans8</sans>
-        <tans>diff_zt</tans>
-        <testoptions>z,t</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt8-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt8-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <prt>
-      <name>prt9</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text>/*node1: checking for correct answer ta1*/
-/*node2: Computing the derivative of func w wrt to t and for going the other functions*/
-mistake1:diff(func_w,t)</text>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checks for correct answer</description>
-        <answertest>Diff</answertest>
-        <sans>ans9</sans>
-        <tans>ta1</tans>
-        <testoptions>x,y,z,t,u</testoptions>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt9-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>1</falsenextnode>
-        <falseanswernote>prt9-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-      <node>
-        <name>1</name>
-        <description>Computing the derivative of func w wrt to t and for going the other functions</description>
-        <answertest>AlgEquiv</answertest>
-        <sans>ans9</sans>
-        <tans>mistake1</tans>
-        <testoptions/>
-        <quiet>0</quiet>
-        <truescoremode>+</truescoremode>
-        <truescore>0</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt9-2-T</trueanswernote>
-        <truefeedback format="html">
-          <text><![CDATA[<p>You have differentiated \(w\) with respect to \(t\) however you should have find the sum of the partial derivatives.<p>]]></text>
-        </truefeedback>
-        <falsescoremode>-</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt9-2-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
-    <deployedseed>1951675873</deployedseed>
-    <deployedseed>583206606</deployedseed>
-    <deployedseed>905284305</deployedseed>
-    <deployedseed>1425272894</deployedseed>
-    <deployedseed>309033218</deployedseed>
-    <deployedseed>137316911</deployedseed>
-    <deployedseed>1216896202</deployedseed>
-    <deployedseed>441636235</deployedseed>
-    <deployedseed>1876495368</deployedseed>
-    <deployedseed>739278517</deployedseed>
-    <deployedseed>2052438772</deployedseed>
-    <deployedseed>848454781</deployedseed>
-    <deployedseed>22633043</deployedseed>
-    <deployedseed>1002998043</deployedseed>
-    <deployedseed>1524039076</deployedseed>
-    <deployedseed>1639238357</deployedseed>
-    <deployedseed>1804907177</deployedseed>
-    <deployedseed>316347812</deployedseed>
-    <deployedseed>1576273804</deployedseed>
-    <deployedseed>1918566404</deployedseed>
-    <deployedseed>2064527273</deployedseed>
-    <deployedseed>2110774051</deployedseed>
-    <deployedseed>1898323069</deployedseed>
-    <deployedseed>170060721</deployedseed>
-    <deployedseed>1471626708</deployedseed>
-    <deployedseed>1078075289</deployedseed>
-    <deployedseed>2146773527</deployedseed>
-    <deployedseed>2065845044</deployedseed>
-    <deployedseed>1373417395</deployedseed>
-    <deployedseed>2109676899</deployedseed>
-    <deployedseed>211678433</deployedseed>
-    <deployedseed>820851297</deployedseed>
-    <deployedseed>556624763</deployedseed>
-    <deployedseed>617897644</deployedseed>
-    <deployedseed>765128468</deployedseed>
-    <deployedseed>429578793</deployedseed>
-    <deployedseed>47873231</deployedseed>
-    <deployedseed>1085188797</deployedseed>
-    <deployedseed>1235122752</deployedseed>
-    <deployedseed>362115649</deployedseed>
-    <deployedseed>1725951418</deployedseed>
-    <deployedseed>252855807</deployedseed>
-    <deployedseed>790811436</deployedseed>
-    <deployedseed>1227046303</deployedseed>
-    <deployedseed>1137504333</deployedseed>
-    <deployedseed>2069857338</deployedseed>
-    <deployedseed>271988374</deployedseed>
-    <deployedseed>643456608</deployedseed>
-    <deployedseed>1873757783</deployedseed>
-    <deployedseed>1465923795</deployedseed>
-    <deployedseed>292769129</deployedseed>
-    <deployedseed>1197521046</deployedseed>
-    <deployedseed>791473311</deployedseed>
-    <deployedseed>729319927</deployedseed>
-    <deployedseed>924494</deployedseed>
-    <deployedseed>1594433692</deployedseed>
-    <deployedseed>650985169</deployedseed>
-    <deployedseed>1311037681</deployedseed>
-    <deployedseed>243371497</deployedseed>
-    <deployedseed>1981942409</deployedseed>
-    <deployedseed>119496006</deployedseed>
-    <deployedseed>1879347605</deployedseed>
-    <deployedseed>2031201133</deployedseed>
-    <deployedseed>1015727029</deployedseed>
-    <deployedseed>525154682</deployedseed>
-    <deployedseed>1595480458</deployedseed>
-    <deployedseed>1388064443</deployedseed>
-    <deployedseed>555741430</deployedseed>
-    <deployedseed>74401841</deployedseed>
-    <deployedseed>697353077</deployedseed>
-    <deployedseed>430763423</deployedseed>
-    <deployedseed>1728503803</deployedseed>
-    <deployedseed>332104972</deployedseed>
-    <deployedseed>1553240977</deployedseed>
-    <deployedseed>438111418</deployedseed>
-    <deployedseed>1099769066</deployedseed>
-    <qtest>
-      <testcase>1</testcase>
-      <description/>
-      <testinput>
-        <name>ans1</name>
-        <value>ta1</value>
-      </testinput>
-      <testinput>
-        <name>ans2</name>
-        <value>ta2</value>
-      </testinput>
-      <expected>
-        <name>prt1</name>
-        <expectedscore>1.0000000</expectedscore>
-        <expectedpenalty>0.0000000</expectedpenalty>
-        <expectedanswernote>prt1-1-T</expectedanswernote>
-      </expected>
-      <expected>
-        <name>prt2</name>
-        <expectedscore>1.0000000</expectedscore>
-        <expectedpenalty>0.0000000</expectedpenalty>
-        <expectedanswernote>prt2-1-T</expectedanswernote>
-      </expected>
-    </qtest>
-  </question>
+<decimals>.</decimals>
+<scientificnotation>*10</scientificnotation>
+<multiplicationsign>dot</multiplicationsign>
+<sqrtsign>1</sqrtsign>
+<complexno>i</complexno>
+<inversetrig>cos-1</inversetrig>
+<logicsymbol>lang</logicsymbol>
+<matrixparens>[</matrixparens>
+<isbroken>0</isbroken>
+<variantsselectionseed />
+<deployedseed>1951675873</deployedseed>
+<deployedseed>583206606</deployedseed>
+<deployedseed>905284305</deployedseed>
+<deployedseed>1425272894</deployedseed>
+<deployedseed>309033218</deployedseed>
+<deployedseed>137316911</deployedseed>
+<deployedseed>1216896202</deployedseed>
+<deployedseed>441636235</deployedseed>
+<deployedseed>1876495368</deployedseed>
+<deployedseed>739278517</deployedseed>
+<deployedseed>2052438772</deployedseed>
+<deployedseed>848454781</deployedseed>
+<deployedseed>22633043</deployedseed>
+<deployedseed>1002998043</deployedseed>
+<deployedseed>1524039076</deployedseed>
+<deployedseed>1639238357</deployedseed>
+<deployedseed>1804907177</deployedseed>
+<deployedseed>316347812</deployedseed>
+<deployedseed>1576273804</deployedseed>
+<deployedseed>1918566404</deployedseed>
+<deployedseed>2064527273</deployedseed>
+<deployedseed>2110774051</deployedseed>
+<deployedseed>1898323069</deployedseed>
+<deployedseed>170060721</deployedseed>
+<deployedseed>1471626708</deployedseed>
+<deployedseed>1078075289</deployedseed>
+<deployedseed>2146773527</deployedseed>
+<deployedseed>2065845044</deployedseed>
+<deployedseed>1373417395</deployedseed>
+<deployedseed>2109676899</deployedseed>
+<deployedseed>211678433</deployedseed>
+<deployedseed>820851297</deployedseed>
+<deployedseed>556624763</deployedseed>
+<deployedseed>617897644</deployedseed>
+<deployedseed>765128468</deployedseed>
+<deployedseed>429578793</deployedseed>
+<deployedseed>47873231</deployedseed>
+<deployedseed>1085188797</deployedseed>
+<deployedseed>1235122752</deployedseed>
+<deployedseed>362115649</deployedseed>
+<deployedseed>1725951418</deployedseed>
+<deployedseed>252855807</deployedseed>
+<deployedseed>790811436</deployedseed>
+<deployedseed>1227046303</deployedseed>
+<deployedseed>1137504333</deployedseed>
+<deployedseed>2069857338</deployedseed>
+<deployedseed>271988374</deployedseed>
+<deployedseed>643456608</deployedseed>
+<deployedseed>1873757783</deployedseed>
+<deployedseed>1465923795</deployedseed>
+<deployedseed>292769129</deployedseed>
+<deployedseed>1197521046</deployedseed>
+<deployedseed>791473311</deployedseed>
+<deployedseed>729319927</deployedseed>
+<deployedseed>924494</deployedseed>
+<deployedseed>1594433692</deployedseed>
+<deployedseed>650985169</deployedseed>
+<deployedseed>1311037681</deployedseed>
+<deployedseed>243371497</deployedseed>
+<deployedseed>1981942409</deployedseed>
+<deployedseed>119496006</deployedseed>
+<deployedseed>1879347605</deployedseed>
+<deployedseed>2031201133</deployedseed>
+<deployedseed>1015727029</deployedseed>
+<deployedseed>525154682</deployedseed>
+<deployedseed>1595480458</deployedseed>
+<deployedseed>1388064443</deployedseed>
+<deployedseed>555741430</deployedseed>
+<deployedseed>74401841</deployedseed>
+<deployedseed>697353077</deployedseed>
+<deployedseed>430763423</deployedseed>
+<deployedseed>1728503803</deployedseed>
+<deployedseed>332104972</deployedseed>
+<deployedseed>1553240977</deployedseed>
+<deployedseed>438111418</deployedseed>
+<deployedseed>1099769066</deployedseed>
+</question>
 </quiz>
