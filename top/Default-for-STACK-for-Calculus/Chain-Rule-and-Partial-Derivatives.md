@@ -42,3 +42,13 @@ Review decision: REJECT (keep_draft=True, plan_changed=False)
 Feedback to Author: In prt2's final false-branch feedback, replace the generic "\(\sin(cp)\)" with the drawn function, using {@func_x@} (e.g. "Differentiate \(x={@func_x@}\) with respect to \(p\). The derivative of the inner function is a factor."). Check the other generic hints for letters that should show the actual drawn values and change them the same way. Keep everything else as it is.
 ```
 
+## Entry 4 — author · build round 2 (2026-12-17T12:14:48)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Potential_response_trees.md, Authoring/Feedback.md, Authoring/Answer_Tests/Grading_recipes.md, Authoring/CASText.md, Authoring/Variables.md
+```
+

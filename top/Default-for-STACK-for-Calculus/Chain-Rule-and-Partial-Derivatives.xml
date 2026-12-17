@@ -358,7 +358,7 @@ zero_s:diff(func_w,s);</text>
     <falsenextnode>-1</falsenextnode>
     <falseanswernote>prt2-2-F</falseanswernote>
     <falsefeedback format="html">
-      <text><![CDATA[<p>Differentiate \(\sin(cp)\) with respect to \(p\). The derivative of the inner function \(cp\) is a factor.</p>]]></text>
+      <text><![CDATA[<p>Differentiate \(x={@func_x@}\) with respect to \(p\). The derivative of the inner function is a factor.</p>]]></text>
     </falsefeedback>
   </node>
 </prt>
@@ -403,7 +403,7 @@ zero_s:diff(func_w,s);</text>
     <falsenextnode>-1</falsenextnode>
     <falseanswernote>prt3-2-F</falseanswernote>
     <falsefeedback format="html">
-      <text><![CDATA[<p>Differentiate the expression for \(p\) with respect to \(t\) term by term.</p>]]></text>
+      <text><![CDATA[<p>Differentiate \(p={@func_p@}\) with respect to \(t\) term by term.</p>]]></text>
     </falsefeedback>
   </node>
 </prt>
@@ -512,7 +512,7 @@ zero_s:diff(func_w,s);</text>
     <falsenextnode>-1</falsenextnode>
     <falseanswernote>prt5-2-F</falseanswernote>
     <falsefeedback format="html">
-      <text><![CDATA[<p>Differentiate the expression for \(y\) with respect to \(p\) term by term. Only terms containing \(p\) contribute.</p>]]></text>
+      <text><![CDATA[<p>Differentiate \(y={@func_y@}\) with respect to \(p\) term by term. Only terms containing \(p\) contribute.</p>]]></text>
     </falsefeedback>
   </node>
 </prt>
@@ -557,7 +557,7 @@ zero_s:diff(func_w,s);</text>
     <falsenextnode>-1</falsenextnode>
     <falseanswernote>prt6-2-F</falseanswernote>
     <falsefeedback format="html">
-      <text><![CDATA[<p>Differentiate the expression for \(y\) with respect to \(t\) term by term. Only terms containing \(t\) contribute.</p>]]></text>
+      <text><![CDATA[<p>Differentiate \(y={@func_y@}\) with respect to \(t\) term by term. Only terms containing \(t\) contribute.</p>]]></text>
     </falsefeedback>
   </node>
 </prt>
@@ -666,7 +666,7 @@ zero_s:diff(func_w,s);</text>
     <falsenextnode>-1</falsenextnode>
     <falseanswernote>prt8-2-F</falseanswernote>
     <falsefeedback format="html">
-      <text><![CDATA[<p>Differentiate \(z\) with respect to \(t\), treating \(s\) as a constant. Use the power rule for the power of \(t\).</p>]]></text>
+      <text><![CDATA[<p>Differentiate \(z={@func_z@}\) with respect to \(t\), treating \(s\) as a constant. Use the power rule for the power of \(t\).</p>]]></text>
     </falsefeedback>
   </node>
 </prt>
