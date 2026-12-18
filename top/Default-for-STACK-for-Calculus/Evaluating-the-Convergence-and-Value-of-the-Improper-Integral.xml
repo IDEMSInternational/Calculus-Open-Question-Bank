@@ -156,68 +156,53 @@ ta_4:random_permutation([[ta_2, true],[ta_3, false],["Divergent and convergent",
       <options/>
     </input>
     <prt>
-      <name>prt1</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text>/*node 0:checks for correct answers*/
+  <name>prt1</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <feedbackvariables>
+    <text>/*node 0:checks for correct answers*/
 
 /*node 1:Calculating the integral as F(a)-F(b) instead of F(b)-F(a)*/
-mistake_1:int(fx,upper_lm, lower_lm) ;</text>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>checks for the correct answer</description>
-        <answertest>AlgEquiv</answertest>
-        <sans>ans1</sans>
-        <tans>ta_1</tans>
-        <testoptions/>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt1-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>1</falsenextnode>
-        <falseanswernote>prt1-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-      <node>
-        <name>1</name>
-        <description>checks for the first mistake</description>
-        <answertest>AlgEquiv</answertest>
-        <sans>ans1</sans>
-        <tans>mistake_1</tans>
-        <testoptions/>
-        <quiet>0</quiet>
-        <truescoremode>+</truescoremode>
-        <truescore>0</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt1-2-T</trueanswernote>
-        <truefeedback format="html">
-          <text><![CDATA[<p>You calculated the value of the integral in a wrong format \(F(a)-F(b)\),instead of \(F(b)-F(a)\)</p>
+mistake_1: -ta_1;</text>
+  </feedbackvariables>
+  <node>
+    <name>0</name>
+    <description>checks for the correct answer</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>ta_1</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-1-T</trueanswernote>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>checks for the first mistake</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>mistake_1</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>You calculated the value of the integral in a wrong format \(F(a)-F(b)\),instead of \(F(b)-F(a)\)</p>
 <p>Hint: Check the worked out solution</p>]]></text>
-        </truefeedback>
-        <falsescoremode>-</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt1-2-F</falseanswernote>
-        <falsefeedback format="html">
-          <text/>
-        </falsefeedback>
-      </node>
-    </prt>
+    </truefeedback>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt1-2-F</falseanswernote>
+  </node>
+</prt>
     <prt>
       <name>prt2</name>
       <value>1.0000000</value>
@@ -330,149 +315,180 @@ mistake_1:int(fx,upper_lm, lower_lm) ;</text>
         <expectedanswernote>prt2-1-T</expectedanswernote>
       </expected>
     </qtest>
-  <qtest>
-  <testcase>2</testcase>
-  <description>The model answers</description>
-  <testinput>
-    <name>ans1</name>
-    <value>ta_1</value>
-  </testinput>
-  <testinput>
-    <name>ans2</name>
-    <value>CT:{#first(mcq_correct(ta_4))#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt1-1-T</expectedanswernote>
-  </expected>
-  <expected>
-    <name>prt2</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt2-1-T</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>3</testcase>
-  <description>ans1: 0 (tried by the build)</description>
-  <testinput>
-    <name>ans1</name>
-    <value>0</value>
-  </testinput>
-  <testinput>
-    <name>ans2</name>
-    <value>CT:{#first(mcq_correct(ta_4))#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt1-2-F</expectedanswernote>
-  </expected>
-  <expected>
-    <name>prt2</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt2-1-T</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>4</testcase>
-  <description>ans1: its model answer plus 1 (tried by the build)</description>
-  <testinput>
-    <name>ans1</name>
-    <value>ev(ta_1+1, simp)</value>
-  </testinput>
-  <testinput>
-    <name>ans2</name>
-    <value>CT:{#first(mcq_correct(ta_4))#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt1-2-F</expectedanswernote>
-  </expected>
-  <expected>
-    <name>prt2</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt2-1-T</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>5</testcase>
-  <description>ans1: its model answer times w (tried by the build)</description>
-  <testinput>
-    <name>ans1</name>
-    <value>ev(if is(ev(ta_1, simp) = 0) then w else (ta_1)*w, simp)</value>
-  </testinput>
-  <testinput>
-    <name>ans2</name>
-    <value>CT:{#first(mcq_correct(ta_4))#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt1-2-F</expectedanswernote>
-  </expected>
-  <expected>
-    <name>prt2</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt2-1-T</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>6</testcase>
-  <description>ans2: its first wrong option (tried by the build)</description>
-  <testinput>
-    <name>ans2</name>
-    <value>CT:{#first(mcq_incorrect(ta_4))#}</value>
-  </testinput>
-  <testinput>
-    <name>ans1</name>
-    <value>ta_1</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt1-1-T</expectedanswernote>
-  </expected>
-  <expected>
-    <name>prt2</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt2-1-F</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>7</testcase>
-  <description>ans2: its last wrong option (tried by the build)</description>
-  <testinput>
-    <name>ans2</name>
-    <value>CT:{#last(mcq_incorrect(ta_4))#}</value>
-  </testinput>
-  <testinput>
-    <name>ans1</name>
-    <value>ta_1</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt1-1-T</expectedanswernote>
-  </expected>
-  <expected>
-    <name>prt2</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt2-1-F</expectedanswernote>
-  </expected>
-</qtest>
+
+    <qtest>
+      <testcase>2</testcase>
+      <description>Reversed limits value F(a)-F(b)</description>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#-ta_1#}</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#first(mcq_correct(ta_4))#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-2-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+
+    <qtest>
+      <testcase>3</testcase>
+      <description>The model answers</description>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#ta_1#}</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#first(mcq_correct(ta_4))#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+
+    <qtest>
+      <testcase>4</testcase>
+      <description>ans1: 0 (tried by the build)</description>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#0#}</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#first(mcq_correct(ta_4))#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-2-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+
+    <qtest>
+      <testcase>5</testcase>
+      <description>ans1: its model answer plus 1 (tried by the build)</description>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#ev(ta_1+1, simp)#}</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#first(mcq_correct(ta_4))#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-2-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+
+    <qtest>
+      <testcase>6</testcase>
+      <description>ans1: its model answer times w (tried by the build)</description>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#ev(if is(ev(ta_1, simp) = 0) then w else (ta_1)*w, simp)#}</value>
+      </testinput>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#first(mcq_correct(ta_4))#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-2-F</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt2-1-T</expectedanswernote>
+      </expected>
+    </qtest>
+
+    <qtest>
+      <testcase>7</testcase>
+      <description>ans2: its first wrong option (tried by the build)</description>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#first(mcq_incorrect(ta_4))#}</value>
+      </testinput>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#ta_1#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-F</expectedanswernote>
+      </expected>
+    </qtest>
+
+    <qtest>
+      <testcase>8</testcase>
+      <description>ans2: its last wrong option (tried by the build)</description>
+      <testinput>
+        <name>ans2</name>
+        <value>CT:{#last(mcq_incorrect(ta_4))#}</value>
+      </testinput>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#ta_1#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>1.0000000</expectedscore>
+        <expectedpenalty>0.0000000</expectedpenalty>
+        <expectedanswernote>prt1-1-T</expectedanswernote>
+      </expected>
+      <expected>
+        <name>prt2</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt2-1-F</expectedanswernote>
+      </expected>
+    </qtest>
 </question>
 </quiz>
