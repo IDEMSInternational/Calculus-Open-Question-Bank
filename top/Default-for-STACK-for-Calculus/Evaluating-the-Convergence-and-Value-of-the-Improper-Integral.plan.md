@@ -1,8 +1,22 @@
-GOAL (non-negotiable): Bug-fix edit of an existing question. The student evaluates an improper integral of c/x^n from a to infinity (exact value) and says whether it converges or diverges. The question's behaviour does not change.
-STRUCTURE (non-negotiable): Unchanged: two parts on one screen, graded independently. Part 1 is the exact value, part 2 is a dropdown (Convergent / Divergent / "Divergent and convergent").
-RANDOMIZATION (negotiable): Unchanged: numerator 1..10, exponent 2..6, lower limit 1..5, upper limit infinity, dropdown order shuffled. (Every variant converges; accepted for this round.)
-ANSWER TESTS (negotiable): Unchanged. Part 1: equivalent to the exact value; reversed-limits mistake (value of the integral from infinity to a) scores 0 with the existing hint. Part 2: chosen option equals the correct one.
-FEEDBACK (negotiable): Keep the reversed-limits hint. Fixes to the worked solution: replace the undefined {@b@} with t, and add the missing braces in the first integral's lower limit so it renders correctly. Fix the test case so it uses the real variables (ta_1 and the correct option from ta_4) and passes. Correct the mistaken comment in the feedback variables ("node 2" should be node 1). Replace the stored description, which wrongly talks about inverse trig and substitution, with one matching the question. Keep the inf/minf note: it lets a student who wrongly thinks the integral diverges type inf. Silent marks: allowed.
+GOAL (non-negotiable): The edited question still has the student evaluate ∫ from a to ∞ of c/x^n dx (exact value) and say whether it converges or diverges. This change fixes bugs only; behaviour stays the same.
+
+STRUCTURE (non-negotiable): Two parts on one screen, graded independently: part 1 an algebraic input for the exact value; part 2 a dropdown (Convergent / Divergent / "Divergent and convergent", order shuffled). No follow-through.
+
+RANDOMIZATION (negotiable): Unchanged: numerator c = 1..10, exponent n = 2..6, lower limit a = 1..5, upper limit always ∞, dropdown order shuffled. Every variant converges (known, left as is).
+
+ANSWER TESTS (negotiable): Unchanged. Part 1: equivalent to the exact value; otherwise check for the reversed-limits value (∫ from ∞ to a), 0 marks plus hint. Part 2: chosen option equals the correct one. Keep the inf/minf note in the question text: it is there for students who wrongly think the integral diverges.
+
+FEEDBACK (negotiable): Unchanged feedback behaviour (reversed-limits hint on part 1; nothing more on part 2). Silent marks: allowed. Fixes:
+1. Worked solution: replace the undefined {@b@} with t.
+2. Worked solution: add the missing braces in the first integral's lower limit, \int_{{@lower_lm@}}^{{@upper_lm@}}.
+3. Test case: use the real variables ta_1 and ta_2 (not ta1/ta2) and the correct dropdown value (mcq_correct(ta_4)[1]), so it passes as expected.
+4. Feedback variables comment: relabel the reversed-limits check from "node 2" to the right node.
+5. Question description: replace the inverse-trig/substitution text with one that matches this question (improper integral of c/x^n, convergence and value).
+
 PRT/QTEST SUGGESTIONS: (none)
-REFERENCE POINTERS (optional): Authoring/Potential_response_trees.md
+
+REFERENCE POINTERS (optional):
+Authoring/Question_note.md
+Authoring/Potential_response_trees.md
+
 ADDITIONAL LANGUAGES (optional): (none)
