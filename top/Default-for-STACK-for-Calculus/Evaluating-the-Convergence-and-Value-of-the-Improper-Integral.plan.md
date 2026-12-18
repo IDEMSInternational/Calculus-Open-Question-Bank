@@ -1,17 +1,8 @@
-GOAL (non-negotiable): The student evaluates ∫ from a to ∞ of c/x^n dx exactly and says whether it converges or diverges. Behaviour unchanged; only bugs fixed.
-
-STRUCTURE (non-negotiable): Two parts, unchanged. Part 1: value of the integral (expression). Part 2: dropdown convergent/divergent. Graded independently.
-
-RANDOMIZATION (negotiable): Unchanged. c=1..10, n=2..6, a=1..5, upper limit infinity, dropdown order shuffled. All variants converge (left as is; bug fixes only).
-
-ANSWER TESTS (negotiable): Unchanged. Part 1 accepts any equivalent form of the exact value. Part 2 accepts the correct option.
-
-FEEDBACK (negotiable): Part 1 keeps its reversed-limits branch (wrong answer: integral from inf to a, i.e. the negative of the right value; score 0, existing hint). Part 2: no feedback beyond right/wrong. Silent marks: allowed. Fixes: in the worked solution replace undefined {@b@} with t; add missing braces so first integral lower limit is {{@lower_lm@}}; check it reads correctly on several variants. Correct the comment labelling the mistake check as "node 2". Fix the test case to use ta_1 and first(mcq_correct(ta_4)); it must pass. Rewrite the stored description to match the question (improper integral of c/x^n over [a, inf) with convergence judgement), removing the inverse-trig text.
-
+GOAL (non-negotiable): Bug-fix edit of an existing question. The student evaluates an improper integral of c/x^n from a to infinity (exact value) and says whether it converges or diverges. The question's behaviour does not change.
+STRUCTURE (non-negotiable): Unchanged: two parts on one screen, graded independently. Part 1 is the exact value, part 2 is a dropdown (Convergent / Divergent / "Divergent and convergent").
+RANDOMIZATION (negotiable): Unchanged: numerator 1..10, exponent 2..6, lower limit 1..5, upper limit infinity, dropdown order shuffled. (Every variant converges; accepted for this round.)
+ANSWER TESTS (negotiable): Unchanged. Part 1: equivalent to the exact value; reversed-limits mistake (value of the integral from infinity to a) scores 0 with the existing hint. Part 2: chosen option equals the correct one.
+FEEDBACK (negotiable): Keep the reversed-limits hint. Fixes to the worked solution: replace the undefined {@b@} with t, and add the missing braces in the first integral's lower limit so it renders correctly. Fix the test case so it uses the real variables (ta_1 and the correct option from ta_4) and passes. Correct the mistaken comment in the feedback variables ("node 2" should be node 1). Replace the stored description, which wrongly talks about inverse trig and substitution, with one matching the question. Keep the inf/minf note: it lets a student who wrongly thinks the integral diverges type inf. Silent marks: allowed.
 PRT/QTEST SUGGESTIONS: (none)
-
-REFERENCE POINTERS:
-STACK_question_admin/Testing.md
-Authoring/Question_note.md
-
-ADDITIONAL LANGUAGES: (none)
+REFERENCE POINTERS (optional): Authoring/Potential_response_trees.md
+ADDITIONAL LANGUAGES (optional): (none)
