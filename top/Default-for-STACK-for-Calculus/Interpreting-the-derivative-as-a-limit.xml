@@ -148,44 +148,38 @@ correct_limit:limit(func_num_simp1, h, 0); ]]></text>
       <options>nonotanswered</options>
     </input>
     <prt>
-      <name>prt1</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>Checks for correct answer</description>
-        <answertest>AlgEquiv</answertest>
-        <sans>ans1</sans>
-        <tans>1</tans>
-        <testoptions/>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt1-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt1-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text><![CDATA[<p>The formula for finding the derivative of a function \(f(x)\) at a point \(x = a\) is given by:</p>
+  <name>prt1</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>Checks for correct answer</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>1</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-1-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Correct answer, well done.</p>]]></text>
+    </truefeedback>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt1-1-F</falseanswernote>
+    <falsefeedback format="html">
+      <text><![CDATA[<p>The formula for finding the derivative of a function \(f(x)\) at a point \(x = a\) is given by:</p>
 <p style="margin-left:30px">\( \displaystyle f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}\)</p>
 <p>In this case, we want to find \( \displaystyle f'({@lim_point@})\), so \(a = {@lim_point@}\). Therefore, we have:</p>
 <p style="margin-left:30px">\( 
 \displaystyle f(x)={@func@} \\
 \displaystyle f'({@lim_point@})=  \lim_{h \rightarrow 0} \frac{{@func_coeff*(lim_point + h)^func_power@} - {@func_coeff*lim_point^func_power@}}{h} \)</p>]]></text>
-        </falsefeedback>
-      </node>
-    </prt>
+    </falsefeedback>
+  </node>
+</prt>
     <deployedseed>25610733</deployedseed>
     <deployedseed>1636168159</deployedseed>
     <deployedseed>1446789663</deployedseed>
@@ -194,10 +188,9 @@ correct_limit:limit(func_num_simp1, h, 0); ]]></text>
     <deployedseed>286480389</deployedseed>
     <qtest>
       <testcase>1</testcase>
-      <description/>
       <testinput>
         <name>ans1</name>
-        <value>first(mcq_correct(ta))</value>
+        <value>CT:{#first(mcq_correct(ma))#}</value>
       </testinput>
       <expected>
         <name>prt1</name>
@@ -206,5 +199,34 @@ correct_limit:limit(func_num_simp1, h, 0); ]]></text>
         <expectedanswernote>prt1-1-T</expectedanswernote>
       </expected>
     </qtest>
-  </question>
+
+    <qtest>
+      <testcase>2</testcase>
+      <description>A wrong option that is shown on this variant</description>
+      <testinput>
+        <name>ans1</name>
+        <value>CT:{#first(mcq_incorrect(ma))#}</value>
+      </testinput>
+      <expected>
+        <name>prt1</name>
+        <expectedscore>0.0000000</expectedscore>
+        <expectedpenalty>0.1000000</expectedpenalty>
+        <expectedanswernote>prt1-1-F</expectedanswernote>
+      </expected>
+    </qtest>
+  <qtest>
+  <testcase>3</testcase>
+  <description>ans1: its last wrong option (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#last(mcq_incorrect(ma))#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt1-1-F</expectedanswernote>
+  </expected>
+</qtest>
+</question>
 </quiz>

@@ -41,3 +41,14 @@ FEEDBACK (negotiable): Unchanged. A right answer gets "Correct answer, well done
 PRT/QTEST SUGGESTIONS: Test 2: pick an incorrect option that is shown, expecting score 0 and the wrong outcome note.
 ```
 
+## Entry 3 — author · build round 1 (2026-12-18T10:56:22)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Inputs/Multiple_choice_input.md, STACK_question_admin/Testing.md, Authoring/Potential_response_trees.md, CAS/Random.md, Authoring/Variables.md
+Deviations reported: ANSWER TESTS: the existing test 1 used `ta`, which is not defined in this question, so it would fail on every seed. I changed it to `ma`, the real option list, and the test still expects the correct outcome. I also added the "Correct answer, well done." true-branch feedback, which the plan describes but the draft lacked. I did not run the tests, so there are no failure messages to report.
+```
+
