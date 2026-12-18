@@ -72,3 +72,13 @@ FEEDBACK (negotiable):
 PRT/QTEST SUGGESTIONS: Give every test case an expected score. Cases: model answer with +c (score 1); the model answer with a different constant letter, e.g. +k (1); no +c (0.5); rdm*p+c (0); exp(v)+c (0); 0 (0).
 ```
 
+## Entry 4 — author · build round 1 (2026-12-18T09:51:42)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 2 attempt(s).
+Retriever gave the Author: Authoring/Answer_Tests/Calculus.md, Authoring/Potential_response_trees.md, Authoring/Answer_Tests/Grading_recipes.md, open:calculus/Default-for-STACK-for-Calculus/Find-the-antiderivative-of-a-Exponential-function, open:calculus/Default-for-STACK-for-Calculus/Iterated-Integrals-Question-1
+```
+
