@@ -93,3 +93,14 @@ Qtest observation verdicts: test case 4 / PRT prt1: bug
 Feedback to Author: Grading is right (I checked e^(ax)+c ends on node 2, e^x+c on node 3, model answer and other forms score 1). Two fixes: (1) the title is still "Evaluate the Integral by Power Rule"; the plan says "Evaluate the Integral of an Exponential (e^(ax))". (2) Test case 4 enters rdm*p+c, which is the wrong input: its derivative is a²e^(ax), so it correctly falls through to the generic wrong-answer branch. The mistake "1/a missing" is p+c (e^(ax)+c), whose derivative is rdm*p. Change test 4's input to ev(p+c,simp), expecting score 0 and note prt1-3-T.
 ```
 
+## Entry 6 — author · build round 2 (2026-12-18T09:53:09)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Answer_Tests/Calculus.md, Authoring/Potential_response_trees.md, Authoring/Feedback.md, Authoring/Answer_Tests/Grading_recipes.md, STACK_question_admin/Testing.md
+Deviations reported: The title isn't one of the fields I can output, so I couldn't change it. It needs to become "Evaluate the Integral of an Exponential (e^(ax))" by hand or in the build. In test 4 I expect NODE2-T, not the reviewer's prt1-3-T. In these fields the "1/a missing" check is node 2, and node 3 is the e^x check.
+```
+

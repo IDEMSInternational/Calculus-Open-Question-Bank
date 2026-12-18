@@ -180,7 +180,7 @@ q:exp(v);</text>
   <description>Factor 1/a missing</description>
   <testinput>
     <name>ans1</name>
-    <value>CT:{#ev(rdm*p+c,simp)#}</value>
+    <value>CT:{#ev(p+c,simp)#}</value>
   </testinput>
   <expected>
     <name>prt1</name>
@@ -204,6 +204,70 @@ q:exp(v);</text>
     <expectedanswernote>prt1-4-T</expectedanswernote>
   </expected>
 </qtest>
+
+<qtest>
+  <testcase>6</testcase>
+  <description>Zero</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#0#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt1-4-F</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>7</testcase>
+  <description>ans1: its model answer factored (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#ev(factor(tans), simp)#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>8</testcase>
+  <description>ans1: its model answer plus 1 (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#ev(tans+1, simp)#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt1-1-T</expectedanswernote>
+  </expected>
+</qtest>
+
+<qtest>
+  <testcase>9</testcase>
+  <description>ans1: its model answer times w (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>CT:{#ev(if is(ev(tans, simp) = 0) then w else (tans)*w, simp)#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt1-4-F</expectedanswernote>
+  </expected>
+</qtest>
+
+
+
+
 <defaultgrade>1</defaultgrade>
 <hidden>0</hidden>
 <idnumber />
@@ -243,59 +307,17 @@ q:exp(v);</text>
 <deployedseed>1845746763</deployedseed>
 <deployedseed>217603590</deployedseed>
 <qtest>
-  <testcase>6</testcase>
-  <description>Zero</description>
+  <testcase>10</testcase>
+  <description>ans1: its model answer simplified (tried by the build)</description>
   <testinput>
     <name>ans1</name>
-    <value>CT:{#0#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt1-4-F</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>7</testcase>
-  <description>ans1: its model answer factored (tried by the build)</description>
-  <testinput>
-    <name>ans1</name>
-    <value>CT:{#ev(factor(tans), simp)#}</value>
+    <value>CT:{#ev(fullratsimp(tans), simp)#}</value>
   </testinput>
   <expected>
     <name>prt1</name>
     <expectedscore>1.0000000</expectedscore>
     <expectedpenalty>0.0000000</expectedpenalty>
     <expectedanswernote>prt1-1-T</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>8</testcase>
-  <description>ans1: its model answer plus 1 (tried by the build)</description>
-  <testinput>
-    <name>ans1</name>
-    <value>CT:{#ev(tans+1, simp)#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>1.0000000</expectedscore>
-    <expectedpenalty>0.0000000</expectedpenalty>
-    <expectedanswernote>prt1-1-T</expectedanswernote>
-  </expected>
-</qtest>
-<qtest>
-  <testcase>9</testcase>
-  <description>ans1: its model answer times w (tried by the build)</description>
-  <testinput>
-    <name>ans1</name>
-    <value>CT:{#ev(if is(ev(tans, simp) = 0) then w else (tans)*w, simp)#}</value>
-  </testinput>
-  <expected>
-    <name>prt1</name>
-    <expectedscore>0.0000000</expectedscore>
-    <expectedpenalty>0.1000000</expectedpenalty>
-    <expectedanswernote>prt1-4-F</expectedanswernote>
   </expected>
 </qtest>
 </question>
