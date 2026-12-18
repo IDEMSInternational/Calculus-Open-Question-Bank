@@ -105,3 +105,13 @@ FEEDBACK (negotiable): Right: "Correct answer, well done." Wrong: one short hint
 PRT/QTEST SUGGESTIONS: Keep test 1 (correct option, score 1). Test 2: pick first(mcq_incorrect(ma)), expecting score 0 and a wrong outcome (not a fixed distractor key, as the distractors shown vary by variant). Optionally test 3: last(mcq_incorrect(ma)), score 0.
 ```
 
+## Entry 6 — author · build round 2 (2026-12-18T11:00:13)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Inputs/Multiple_choice_input.md, STACK_question_admin/Testing.md, Authoring/Potential_response_trees.md, CAS/Random.md, Authoring/Variables.md
+```
+
