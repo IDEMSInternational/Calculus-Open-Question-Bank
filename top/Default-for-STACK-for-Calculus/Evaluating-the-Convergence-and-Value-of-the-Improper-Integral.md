@@ -58,3 +58,13 @@ Retriever gave the Author: Authoring/Potential_response_trees.md, Authoring/Answ
 Deviations reported: Fix 5 (replace the stored description) was not done. The output format has no description field, so I couldn't change it. The new text would be: "Improper integral of c/x^n from a to infinity: exact value and convergence verdict."
 ```
 
+## Entry 4 — planner · review (2026-12-18T10:12:56)
+
+**Reference files fetched:**
+- (none)
+
+```text
+Review decision: REJECT (keep_draft=True, plan_changed=False)
+Feedback to Author: The reversed-limits check in prt1 is dead. mistake_1 is defined as int(fx,upper_lm,lower_lm), which is not a valid integral. try_answer with -ta_1 (the reversed-limits value, e.g. -2 on variant 520111421 and -4/5 on variant 1730022432) still ends at prt1-2-F with no hint. Redefine it as mistake_1: -ta_1, which equals F(a)-F(b) in the limit. Add a qtest with ans1 = -ta_1 and ans2 = the correct option. It should give prt1 score 0 and answer note prt1-2-T, with the hint shown, and prt2 score 1. Keep everything else as it is. If you can, also update the stored description to "Improper integral of c/x^n from a to infinity: exact value and convergence verdict."
+```
+
