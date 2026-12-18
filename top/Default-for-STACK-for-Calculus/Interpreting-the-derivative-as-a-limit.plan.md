@@ -1,17 +1,18 @@
-GOAL (non-negotiable): Edited question: the student recognises the limit definition of the derivative at a point. Given f(x) = c*x^n and a point a, they choose which difference-quotient limit equals f'(a). The change is a rebuild that checks and fixes the tests; the maths and pedagogy stay the same.
+GOAL (non-negotiable): Edited question: the student recognises the limit definition of the derivative at a point. Given f(x) = c*x^n and a point a, they choose which difference-quotient limit equals f'(a). This round adds a short hint for each distractor.
 
-STRUCTURE (non-negotiable): One part with one multiple-choice (radio) input and one grading tree. The student chooses one of four limit expressions: the correct one plus three distractors drawn from five. The question text, options, distractor set and worked solution are unchanged.
+STRUCTURE (non-negotiable): One part with one multiple-choice (radio) input and one grading tree. The student chooses one of four limit expressions: the correct one plus three distractors drawn from five. Question text, options, distractor set and worked solution are unchanged.
 
 RANDOMIZATION (negotiable): Unchanged. The coefficient c is 3..10, the power n is 2..6 and the point a is 2..5. Three of the five distractors are chosen at random, and the order of the four options is shuffled.
 
-ANSWER TESTS (negotiable): Unchanged. The check compares the chosen option's key with the key of the correct option, and a right answer scores 1. Keep the existing test 1, where the student picks the correct option, expecting score 1 and the correct outcome. Add test 2, where the student picks a wrong option that is always shown on the variant (for example first(mcq_incorrect(ta))), expecting score 0 and the wrong outcome. Do not use a fixed distractor key, because the distractors shown vary by variant. Run all tests on every deployed seed and report any failure message exactly.
+ANSWER TESTS (negotiable): The correct option scores 1; any other scores 0. Each distractor is recognised by its own key (2-6) so it can get its own hint. All wrong options score 0.
 
-FEEDBACK (negotiable): Unchanged. A right answer gets "Correct answer, well done." A wrong answer gets the existing generic feedback, which restates the definition and shows the correct limit. Silent marks: allowed. The worked solution is unchanged. If the tests show a problem, fix the minimum needed and say what was fixed.
+FEEDBACK (negotiable): Right: "Correct answer, well done." Wrong: one short hint per distractor, shown only for the option chosen, and the correct limit is no longer written out in the wrong-answer feedback. Hints: option 2 (x left in the subtracted term): "Substitute x = a in the second term too: it should be the number f(a), not a function of x." Option 3 (x left in the first term): "The first term should be f(a+h), with x replaced by a+h, not x+h." Option 4 (x in both terms): "Both terms must use the point a: f(a+h) and f(a)." Option 5 (power moved inside the bracket): "The power applies to the whole (a+h), not only to h: it is (a+h)^n." Option 6 (h tends to the point): "In the definition h tends to 0, not to a." Each hint may also briefly restate the definition f'(a) = lim_{h->0} (f(a+h)-f(a))/h. Worked solution unchanged. Silent marks: allowed.
 
-PRT/QTEST SUGGESTIONS: Test 2: pick an incorrect option that is shown, expecting score 0 and the wrong outcome note.
+PRT/QTEST SUGGESTIONS: Keep test 1 (correct option, score 1). Test 2: pick first(mcq_incorrect(ma)), expecting score 0 and a wrong outcome (not a fixed distractor key, as the distractors shown vary by variant). Optionally test 3: last(mcq_incorrect(ma)), score 0.
 
 REFERENCE POINTERS (optional):
 Authoring/Inputs/Multiple_choice_input.md
+Authoring/Potential_response_trees.md
 STACK_question_admin/Testing.md
 
 ADDITIONAL LANGUAGES (optional): (none)
