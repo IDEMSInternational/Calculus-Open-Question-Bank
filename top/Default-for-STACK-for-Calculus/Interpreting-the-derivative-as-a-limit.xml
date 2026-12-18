@@ -148,44 +148,125 @@ correct_limit:limit(func_num_simp1, h, 0); ]]></text>
       <options>nonotanswered</options>
     </input>
     <prt>
-      <name>prt1</name>
-      <value>1.0000000</value>
-      <autosimplify>1</autosimplify>
-      <feedbackstyle>1</feedbackstyle>
-      <feedbackvariables>
-        <text/>
-      </feedbackvariables>
-      <node>
-        <name>0</name>
-        <description>Checks for correct answer</description>
-        <answertest>AlgEquiv</answertest>
-        <sans>ans1</sans>
-        <tans>1</tans>
-        <testoptions/>
-        <quiet>0</quiet>
-        <truescoremode>=</truescoremode>
-        <truescore>1</truescore>
-        <truepenalty/>
-        <truenextnode>-1</truenextnode>
-        <trueanswernote>prt1-1-T</trueanswernote>
-        <truefeedback format="html">
-          <text/>
-        </truefeedback>
-        <falsescoremode>=</falsescoremode>
-        <falsescore>0</falsescore>
-        <falsepenalty/>
-        <falsenextnode>-1</falsenextnode>
-        <falseanswernote>prt1-1-F</falseanswernote>
-        <falsefeedback format="html">
-          <text><![CDATA[<p>The formula for finding the derivative of a function \(f(x)\) at a point \(x = a\) is given by:</p>
-<p style="margin-left:30px">\( \displaystyle f'(a) = \lim_{h \to 0} \frac{f(a + h) - f(a)}{h}\)</p>
-<p>In this case, we want to find \( \displaystyle f'({@lim_point@})\), so \(a = {@lim_point@}\). Therefore, we have:</p>
-<p style="margin-left:30px">\( 
-\displaystyle f(x)={@func@} \\
-\displaystyle f'({@lim_point@})=  \lim_{h \rightarrow 0} \frac{{@func_coeff*(lim_point + h)^func_power@} - {@func_coeff*lim_point^func_power@}}{h} \)</p>]]></text>
-        </falsefeedback>
-      </node>
-    </prt>
+  <name>prt1</name>
+  <value>1</value>
+  <autosimplify>1</autosimplify>
+  <feedbackstyle>1</feedbackstyle>
+  <node>
+    <name>0</name>
+    <description>Checks for correct answer</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>1</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>1</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-1-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Correct answer, well done.</p>]]></text>
+    </truefeedback>
+    <falsenextnode>1</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-1-F</falseanswernote>
+  </node>
+  <node>
+    <name>1</name>
+    <description>Option 2 chosen (x left in subtracted term)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>2</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-2-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Remember \(f'(a) = \lim_{h \to 0} \frac{f(a+h)-f(a)}{h}\). Substitute \(x = a\) in the second term too: it should be the number \(f(a)\), not a function of \(x\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>2</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-2-F</falseanswernote>
+  </node>
+  <node>
+    <name>2</name>
+    <description>Option 3 chosen (x left in first term)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>3</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-3-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Remember \(f'(a) = \lim_{h \to 0} \frac{f(a+h)-f(a)}{h}\). The first term should be \(f(a+h)\), with \(x\) replaced by \(a+h\), not \(x+h\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>3</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-3-F</falseanswernote>
+  </node>
+  <node>
+    <name>3</name>
+    <description>Option 4 chosen (x in both terms)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>4</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-4-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>Remember \(f'(a) = \lim_{h \to 0} \frac{f(a+h)-f(a)}{h}\). Both terms must use the point \(a\): \(f(a+h)\) and \(f(a)\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>4</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-4-F</falseanswernote>
+  </node>
+  <node>
+    <name>4</name>
+    <description>Option 5 chosen (power inside bracket)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>5</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-5-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>The power applies to the whole \((a+h)\), not only to \(h\): it is \((a+h)^n\).</p>]]></text>
+    </truefeedback>
+    <falsenextnode>5</falsenextnode>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falseanswernote>prt1-5-F</falseanswernote>
+  </node>
+  <node>
+    <name>5</name>
+    <description>Option 6 chosen (h tends to a)</description>
+    <answertest>AlgEquiv</answertest>
+    <sans>ans1</sans>
+    <tans>6</tans>
+    <quiet>0</quiet>
+    <truescoremode>=</truescoremode>
+    <truescore>0</truescore>
+    <truenextnode>-1</truenextnode>
+    <trueanswernote>prt1-6-T</trueanswernote>
+    <truefeedback format="html">
+      <text><![CDATA[<p>In the definition \(f'(a) = \lim_{h \to 0} \frac{f(a+h)-f(a)}{h}\), \(h\) tends to 0, not to \(a\).</p>]]></text>
+    </truefeedback>
+    <falsescoremode>=</falsescoremode>
+    <falsescore>0</falsescore>
+    <falsenextnode>-1</falsenextnode>
+    <falseanswernote>prt1-6-F</falseanswernote>
+  </node>
+</prt>
     <deployedseed>25610733</deployedseed>
     <deployedseed>1636168159</deployedseed>
     <deployedseed>1446789663</deployedseed>
@@ -194,10 +275,9 @@ correct_limit:limit(func_num_simp1, h, 0); ]]></text>
     <deployedseed>286480389</deployedseed>
     <qtest>
       <testcase>1</testcase>
-      <description/>
       <testinput>
         <name>ans1</name>
-        <value>first(mcq_correct(ta))</value>
+        <value>CT:{#first(mcq_correct(ma))#}</value>
       </testinput>
       <expected>
         <name>prt1</name>
@@ -206,5 +286,6 @@ correct_limit:limit(func_num_simp1, h, 0); ]]></text>
         <expectedanswernote>prt1-1-T</expectedanswernote>
       </expected>
     </qtest>
-  </question>
+
+</question>
 </quiz>
