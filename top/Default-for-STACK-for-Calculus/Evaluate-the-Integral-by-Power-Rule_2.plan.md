@@ -1,24 +1,38 @@
-GOAL (non-negotiable): Edit the existing question so the student integrates e^(a·x) with respect to x, for a negative whole number a, keeping the 1/a factor and giving an antiderivative with a constant. Fix the grading so that correct answers are no longer marked wrong because the model answer used for grading contained +c.
+GOAL: Integrate e^(a·x) with respect to x for a negative whole number a. The student keeps the 1/a factor and gives an antiderivative with a constant of integration. Correct answers must not be marked wrong because the model answer contained +c.
 
-STRUCTURE (non-negotiable): Single part with one algebraic input (ans1) and one grading tree (prt1). The question text, input name and tree name stay as they are. The title changes from "Evaluate the Integral by Power Rule" to "Evaluate the Integral of an Exponential (e^(ax))".
+DESCRIPTION: The student sees "Evaluate the Integral ∫ e^(a·x) dx" and one algebraic input (ans1). The input expects an expression, such as e^(a·x)/a + c. The input checks that the answer is in lowest terms and refuses decimals. There is one part only.
 
-RANDOMIZATION (negotiable): The variable stays x. The multiple a (rdm) is drawn as a distinct negative integer from -2 to -7 (previously -3 to -6), so p = e^(a·x). This was my choice and the user hasn't confirmed it.
+STRUCTURE: Single part with one algebraic input (ans1) graded by one tree (prt1). The title is still "Evaluate the Integral by Power Rule". It was meant to become "Evaluate the Integral of an Exponential (e^(ax))", but the Author could not change it. Edit it by hand.
 
-ANSWER TESTS (negotiable): The grading target (ta1) becomes the plain antiderivative int(p,v) with NO +c. The input's model answer (tans) stays int(p,v)+c so students are shown it. Node 0 uses the Int test with respect to x: any equivalent antiderivative with any constant letter scores 1. If node 0 fails, check whether ans1 is a correct antiderivative with the constant missing (the derivative of ans1 equals p, and the student's answer is not an Int pass). That scores 0.5 with a hint about the constant. This is my choice (the user was asked about 0, half or full marks and didn't say). Then keep the existing wrong-answer checks for 1/a missing and for e^x. Form only: allowed is not needed.
+RANDOMIZATION: The variable is x (v). The multiple a (rdm) is a negative integer drawn as -2-rand(6), so -2 to -7. p = e^(rdm·v). The worked solution is the same for every variant.
 
-FEEDBACK (negotiable):
-- Correct: the existing green tick and "Correct answer, well done."
-- Missing +c, e.g. `e^(ax)/a`: 0.5 marks, hint: "Your antiderivative is correct, but an indefinite integral needs a constant of integration, + c."
-- `rdm*p`, i.e. e^(ax) with the 1/a factor missing: 0 marks, hint: the integral of e^(ax) is (1/a)e^(ax)+c; you appear to have left out the 1/a factor.
-- `exp(v)`, the multiple dropped (e^x): 0 marks, hint reworded: "The integrand is {@p@}; you appear to have integrated e^x, ignoring the coefficient {@rdm@} in the exponent."
-- Worked solution: keep it, name the method (by inspection: the derivative of e^(ax) is a·e^(ax), so divide by a). Display 1/a as a fraction without "1/-3", e.g. -(1/3) or \frac{1}{-3} formatted properly.
-- Question note: fix the mismatched delimiters (\( ... \) throughout).
+ANSWER TESTS:
+- The grading target ta1 is int(p,v) with NO +c. The input's model answer tans is int(p,v)+c, so students are shown the constant.
+- Node 0 uses the Int test with respect to x. Any equivalent antiderivative with any constant letter scores 1.
+- Node 1 runs if node 0 fails. It checks whether diff(ans1,v) equals p, using the feedback variable noconst. If so, the antiderivative is correct but the constant is missing, and the answer scores 0.5.
+- Node 2 checks whether diff(ans1,v) equals rdm·p (1/a missing). It scores 0.
+- Node 3 checks whether diff(ans1,v) equals exp(v) (the coefficient dropped). It scores 0.
+- Any other answer scores 0 with a generic hint.
+- The nodes' AlgEquiv tests are in the XML but the plan did not name them.
 
-PRT/QTEST SUGGESTIONS: Give every test case an expected score. Cases: model answer with +c (score 1); the model answer with a different constant letter, e.g. +k (1); no +c (0.5); rdm*p+c (0); exp(v)+c (0); 0 (0).
+FEEDBACK:
+- Correct (1): "Correct answer, well done."
+- Missing +c (0.5), e.g. e^(ax)/a: "Your antiderivative is correct, but an indefinite integral needs a constant of integration, + c."
+- rdm·p + c (0): the integral of e^(ax) is (1/a)e^(ax)+c, and the 1/a factor was left out.
+- exp(v) + c (0): the student integrated e^x and ignored the coefficient in the exponent. The hint shows the integrand.
+- Any other wrong answer (0): "Not quite. Differentiate your answer and compare it with the integrand…" It says to divide by a and add a constant.
+- The worked solution names the method: the derivative of e^(ax) is a·e^(ax), so divide by a. It shows the factor 1/a and the result.
+- Each wrong answer carries the question's 0.1 penalty.
 
-REFERENCE POINTERS (optional):
-Authoring/Answer_Tests/Calculus.md
-Authoring/Potential_response_trees.md
-Authoring/Feedback.md
+IMPLEMENTATION NOTES:
+- Grading against a model answer with +c marked correct answers wrong. This is why ta1 (no constant) and tans (with constant) are separate variables.
+- The Int test accepts any constant letter. Qtests 2, 7, 8 and 10 confirm that other letters and other forms keep full marks.
+- Node numbering: node 2 is "1/a missing" and node 3 is "e^x". The reviewer's note prt1-3-T therefore means the 1/a-missing branch. Qtest 4 uses p+c, because rdm·p is a different expression from the one the review had in mind.
+- The question note and the worked solution use consistent \( \) delimiters.
+- The worked solution shows 1/rdm with {@1/rdm@} in parentheses. Check how it displays for negative a.
+- Qtest observation, test 4: an earlier round entered c-7·e^(-7x), which STACK graded 0 through the final fall-through, not through node 2. It was meant as an example of "factor missing" but was not that mistake for this variant. Round 2 replaced it with p+c, which is the right case.
+- Qtest 9 (answer times w) and qtest 6 (zero) both end at prt1-4-F, scoring 0.
 
-ADDITIONAL LANGUAGES (optional): (none)
+KEYWORDS: indefinite integral, antiderivative, exponential function, e^(ax), constant of integration, integration by inspection, first-year calculus
+
+QUALITY: 4. It works and tests its point, with targeted feedback for the common mistakes. The title is still the old one, and the 1/a display for negative a should be checked.
