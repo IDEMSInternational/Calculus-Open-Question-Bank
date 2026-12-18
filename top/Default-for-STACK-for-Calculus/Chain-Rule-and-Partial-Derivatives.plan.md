@@ -1,18 +1,17 @@
-GOAL (non-negotiable): Edited question: tests the multivariable chain rule. The student computes the elementary partial derivatives, then assembles dw/dt and dw/ds. The edit fixes errors in the existing question and adds feedback.
+GOAL: Tests the multivariable chain rule. The student computes the elementary partial derivatives, then assembles dw/dt and dw/ds. This is an edited version of an existing question: the model answer for dw/dt is fixed and feedback is added.
 
-STRUCTURE (non-negotiable): Same ten parts. Parts 1-8 are the elementary derivatives dw/dx, dx/dp, dp/dt, dw/dy, dy/dp, dy/dt, dw/dz, dz/dt. Part 9 is dw/dt and part 10 is dw/ds. Parts 1-8 stay independent. Parts 9 and 10 are graded with follow-through: full marks if the answer is correct from the student's own answers to parts 1-8, with the same formula shown in the question text. (Authors' choice, not discussed with user.)
+DESCRIPTION: Ten parts, each an algebraic expression input. Parts 1-8 are the elementary derivatives dw/dx, dx/dp, dp/dt, dw/dy, dy/dp, dy/dt, dw/dz, dz/dt. Part 9 is dw/dt and part 10 is dw/ds.
 
-RANDOMIZATION (negotiable): Unchanged: aa, bb, cc, dd, ee are non-zero integers in -5..5, with the same function shapes. The Author must check that no drawn variant gives a degenerate or undefined derivative (e.g. aa equal to 1 or -1 is fine, but check sqrt and division stay valid), and may exclude values if so.
+STRUCTURE: Parts 1-8 are independent. Parts 9 and 10 are graded with follow-through. They get full marks if they are correct from the student's own answers to parts 1-8 (part 10 uses parts 4 and 7). The chain-rule formula is shown in the question text. Parts 9 and 10 are only graded when the earlier parts are answered; the teacher accepted this.
 
-ANSWER TESTS (negotiable): Fix the model answer ta1. The second term must be diff_wy*diff_yp*diff_pt, not diff_wy*diff_yp*diff_wy; this also corrects the worked solution. Each part checks that the student's answer is algebraically equivalent to the model answer (a derivative-specific test is not needed because the model answers are already derivatives). Use the correct form of comparison for parts 9 and 10, so that any equivalent expression in x,y,z,p,s,t gets full marks. Replace the odd option lists on parts 9 and 10. Fix the qtest, which currently puts ta1 and ta2 into boxes 1 and 2. It should enter each part's own model answer and expect full marks.
+RANDOMIZATION: aa, bb, cc, dd, ee are non-zero integers in -5..5, drawn with rand_with_prohib. The function shapes are fixed: w=sqrt(x^aa+y^aa)+bb*z/y, x=sin(cc*p), y=bb*p+dd*t-ee*s, z=t^dd/s^aa, p=bb-aa*t.
 
-FEEDBACK (negotiable): Part 9: the branch for diff(w,t) is the value 0. Replace it with a hint: "w does not contain t directly; you must sum the chain-rule paths through x, y, z." Same for part 10 with s. Part 9 also gets a branch for the likely mistake of omitting the dp/dt factor in the second term, i.e. diff_wy*diff_yp + diff_wy*diff_yt + diff_wx*diff_xp*diff_pt + diff_wz*diff_zt, scored 0 with the hint "Check that every path through p includes dp/dt." Parts 1-8 get a short hint when the answer is 0 or is a different derivative variable. Fix the notation in the question text so dp/dt uses the partial symbol consistently. Fix the typos: "derivatives", "should have found", and close the p tags. The worked solution names the method: chain rule, summing over all paths.
+ANSWER TESTS: Every part checks algebraic equivalence with the model answer. Parts 9 and 10 also check equivalence with the follow-through expression. The model answer for dw/dt has the second term dw/dy*dy/dp*dp/dt.
 
-PRT/QTEST SUGGESTIONS: A test with every part's model answer expecting full marks, and a test with 0 in parts 9 and 10 expecting the hint branch.
+FEEDBACK: Parts 1-8 give a hint when the answer is 0. Parts 1, 4 and 7 give a hint when the answer is a different derivative. Each part also has a final hint that names the drawn function. Part 9 has a branch for a missing dp/dt factor in the second term, and a hint for the direct derivative diff(w,t). Part 10 has a hint for the direct derivative diff(w,s). The worked solution names the method: chain rule, summing over all paths.
 
-REFERENCE POINTERS (optional):
-Authoring/Answer_Tests/Calculus.md
-Authoring/Potential_response_trees.md
-Authoring/Feedback.md
+IMPLEMENTATION NOTES: The follow-through and missing-dp/dt branches were not reached by the build's test cases. Parts 9 and 10 are not graded if parts 1-8 are blank.
 
-ADDITIONAL LANGUAGES (optional): (none)
+KEYWORDS: chain rule, partial derivatives, multivariable calculus, first-year university calculus
+
+QUALITY: 4. It works and teaches the chain rule with follow-through. Parts 9 and 10 depend on parts 1-8 being answered.
