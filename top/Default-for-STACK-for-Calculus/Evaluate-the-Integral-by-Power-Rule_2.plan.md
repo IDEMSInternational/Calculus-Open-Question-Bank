@@ -1,10 +1,24 @@
-GOAL (non-negotiable): The student finds an antiderivative of e^(a·x), a a negative whole number, keeping the 1/a factor and including a constant of integration.
-STRUCTURE (non-negotiable): Single part, one algebraic answer box, one grading tree. The title changes from "Power Rule" to "Integral of an exponential, e^(ax)".
-RANDOMIZATION (negotiable): a drawn from -2..-7 (was -3..-6), variable stays x. Worked solution unchanged in shape; the display of 1/a is fixed so negative a reads as -1/3, not 1/-3.
-ANSWER TESTS (negotiable): The grading target is the plain antiderivative e^(ax)/a with NO +c (this is the fix: the old target already contained +c, which broke the Int test). The input's model answer shown to students keeps +c. Any equivalent antiderivative with any constant letter scores 1. A correct antiderivative with no constant gets 0.5 with a hint (choice of mine; can be 0 or 1). Constant of integration must be present for full marks.
-FEEDBACK (negotiable): Correct: full marks. Missing +c: "Your antiderivative is right, but add the constant of integration + c." Wrong answers: e^(ax) (1/a missing, score 0, hint: the integral of e^(ax) is (1/a)e^(ax)+c, you seem to have forgotten dividing by a); e^x (coefficient ignored, score 0, hint reworded: you seem to have integrated as if the exponent were just x; the coefficient a must be accounted for). Worked solution: by inspection, derivative of e^(ax) is a e^(ax), so divide by a. Question note delimiters corrected.
-PRT/QTEST SUGGESTIONS: Test cases with expected scores: e^(ax)/a+c -> 1; e^(ax)/a+k -> 1; e^(ax)/a -> 0.5; e^(ax)+c -> 0; e^x+c -> 0; 0 -> 0.
+GOAL (non-negotiable): Edit the existing question so the student integrates e^(a·x) with respect to x, for a negative whole number a, keeping the 1/a factor and giving an antiderivative with a constant. Fix the grading so that correct answers are no longer marked wrong because the model answer used for grading contained +c.
+
+STRUCTURE (non-negotiable): Single part with one algebraic input (ans1) and one grading tree (prt1). The question text, input name and tree name stay as they are. The title changes from "Evaluate the Integral by Power Rule" to "Evaluate the Integral of an Exponential (e^(ax))".
+
+RANDOMIZATION (negotiable): The variable stays x. The multiple a (rdm) is drawn as a distinct negative integer from -2 to -7 (previously -3 to -6), so p = e^(a·x). This was my choice and the user hasn't confirmed it.
+
+ANSWER TESTS (negotiable): The grading target (ta1) becomes the plain antiderivative int(p,v) with NO +c. The input's model answer (tans) stays int(p,v)+c so students are shown it. Node 0 uses the Int test with respect to x: any equivalent antiderivative with any constant letter scores 1. If node 0 fails, check whether ans1 is a correct antiderivative with the constant missing (the derivative of ans1 equals p, and the student's answer is not an Int pass). That scores 0.5 with a hint about the constant. This is my choice (the user was asked about 0, half or full marks and didn't say). Then keep the existing wrong-answer checks for 1/a missing and for e^x. Form only: allowed is not needed.
+
+FEEDBACK (negotiable):
+- Correct: the existing green tick and "Correct answer, well done."
+- Missing +c, e.g. `e^(ax)/a`: 0.5 marks, hint: "Your antiderivative is correct, but an indefinite integral needs a constant of integration, + c."
+- `rdm*p`, i.e. e^(ax) with the 1/a factor missing: 0 marks, hint: the integral of e^(ax) is (1/a)e^(ax)+c; you appear to have left out the 1/a factor.
+- `exp(v)`, the multiple dropped (e^x): 0 marks, hint reworded: "The integrand is {@p@}; you appear to have integrated e^x, ignoring the coefficient {@rdm@} in the exponent."
+- Worked solution: keep it, name the method (by inspection: the derivative of e^(ax) is a·e^(ax), so divide by a). Display 1/a as a fraction without "1/-3", e.g. -(1/3) or \frac{1}{-3} formatted properly.
+- Question note: fix the mismatched delimiters (\( ... \) throughout).
+
+PRT/QTEST SUGGESTIONS: Give every test case an expected score. Cases: model answer with +c (score 1); the model answer with a different constant letter, e.g. +k (1); no +c (0.5); rdm*p+c (0); exp(v)+c (0); 0 (0).
+
 REFERENCE POINTERS (optional):
 Authoring/Answer_Tests/Calculus.md
 Authoring/Potential_response_trees.md
+Authoring/Feedback.md
+
 ADDITIONAL LANGUAGES (optional): (none)
