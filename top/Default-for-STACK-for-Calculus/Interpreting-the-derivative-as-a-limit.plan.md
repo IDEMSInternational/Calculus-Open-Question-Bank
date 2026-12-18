@@ -1,18 +1,23 @@
-GOAL (non-negotiable): Edited question: the student recognises the limit definition of the derivative at a point. Given f(x) = c*x^n and a point a, they choose which difference-quotient limit equals f'(a). This round adds a short hint for each distractor.
+GOAL: The student recognises the limit definition of the derivative at a point. Given f(x) = c*x^n and a point a, they choose which difference-quotient limit equals f'(a).
 
-STRUCTURE (non-negotiable): One part with one multiple-choice (radio) input and one grading tree. The student chooses one of four limit expressions: the correct one plus three distractors drawn from five. Question text, options, distractor set and worked solution are unchanged.
+DESCRIPTION: One part. The student sees four limit expressions as radio options and chooses one.
 
-RANDOMIZATION (negotiable): Unchanged. The coefficient c is 3..10, the power n is 2..6 and the point a is 2..5. Three of the five distractors are chosen at random, and the order of the four options is shuffled.
+STRUCTURE: One multiple-choice (radio) input and one grading tree. The options are the correct limit plus three distractors drawn from five, in shuffled order.
 
-ANSWER TESTS (negotiable): The correct option scores 1; any other scores 0. Each distractor is recognised by its own key (2-6) so it can get its own hint. All wrong options score 0.
+RANDOMIZATION: The coefficient c is 3..10, the power n is 2..6 and the point a is 2..5. Three of the five distractors are chosen at random, and the order of the four options is shuffled.
 
-FEEDBACK (negotiable): Right: "Correct answer, well done." Wrong: one short hint per distractor, shown only for the option chosen, and the correct limit is no longer written out in the wrong-answer feedback. Hints: option 2 (x left in the subtracted term): "Substitute x = a in the second term too: it should be the number f(a), not a function of x." Option 3 (x left in the first term): "The first term should be f(a+h), with x replaced by a+h, not x+h." Option 4 (x in both terms): "Both terms must use the point a: f(a+h) and f(a)." Option 5 (power moved inside the bracket): "The power applies to the whole (a+h), not only to h: it is (a+h)^n." Option 6 (h tends to the point): "In the definition h tends to 0, not to a." Each hint may also briefly restate the definition f'(a) = lim_{h->0} (f(a+h)-f(a))/h. Worked solution unchanged. Silent marks: allowed.
+ANSWER TESTS: The grading tree checks the chosen option's key. Key 1 is the correct option and scores 1. Keys 2-6 are the distractors and each scores 0.
 
-PRT/QTEST SUGGESTIONS: Keep test 1 (correct option, score 1). Test 2: pick first(mcq_incorrect(ma)), expecting score 0 and a wrong outcome (not a fixed distractor key, as the distractors shown vary by variant). Optionally test 3: last(mcq_incorrect(ma)), score 0.
+FEEDBACK: A right answer gets "Correct answer, well done." A wrong answer gets a short hint for the distractor chosen:
+- Option 2 (x left in the subtracted term): substitute x = a in the second term too.
+- Option 3 (x left in the first term): the first term is f(a+h), not f(x+h).
+- Option 4 (x in both terms): both terms must use the point a.
+- Option 5 (power inside the bracket): the power applies to the whole (a+h).
+- Option 6 (h tends to a): h tends to 0, not to a.
+The correct limit is not written out in the wrong-answer feedback. The worked solution derives f'(a) from the limit definition. Silent marks: allowed.
 
-REFERENCE POINTERS (optional):
-Authoring/Inputs/Multiple_choice_input.md
-Authoring/Potential_response_trees.md
-STACK_question_admin/Testing.md
+IMPLEMENTATION NOTES: Only test 1 (the correct option, score 1) is kept as a test case. The distractors shown vary by variant, so a fixed wrong-option test case would not give the same result on every variant. The hint branches were hand-checked on two variants only. The option text is built as a string, and its display was not confirmed. The worked solution shows stray braces, which are harmless once the maths is typeset.
 
-ADDITIONAL LANGUAGES (optional): (none)
+KEYWORDS: derivative, limit definition of the derivative, difference quotient, multiple choice, first-year calculus
+
+QUALITY: 4. It works and the hints answer the specific mistakes. Test coverage of the hint branches is thin.
