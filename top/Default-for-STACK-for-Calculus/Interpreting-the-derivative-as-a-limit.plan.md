@@ -1,18 +1,14 @@
-GOAL (non-negotiable): Unchanged. The student recognises which limit expression (difference quotient) equals f'(a) for f(x) = c*x^n at a point a. This rebuild changes the tests only, not what the question teaches.
+GOAL (non-negotiable): Edited question: the student recognises the limit definition of the derivative at a point. Given f(x) = c*x^n and a point a, they choose which difference-quotient limit equals f'(a). The change is a rebuild that checks and fixes the tests; the maths and pedagogy stay the same.
 
-STRUCTURE (non-negotiable): Unchanged. One multiple-choice part with four options: the correct limit plus 3 of the 5 distractors, shuffled. One check on the chosen option.
+STRUCTURE (non-negotiable): One part with one multiple-choice (radio) input and one grading tree. The student chooses one of four limit expressions: the correct one plus three distractors drawn from five. The question text, options, distractor set and worked solution are unchanged.
 
-RANDOMIZATION (negotiable): Unchanged. c is 3..10, n is 2..6, a is 2..5. 3 of the 5 distractors are drawn at random and the option order is shuffled. Do not change the variables or the deployed seeds.
+RANDOMIZATION (negotiable): Unchanged. The coefficient c is 3..10, the power n is 2..6 and the point a is 2..5. Three of the five distractors are chosen at random, and the order of the four options is shuffled.
 
-ANSWER TESTS (negotiable): Unchanged. The correct option gets full marks and any other option gets 0. Form only: allowed (a multiple-choice key is compared with the correct key).
+ANSWER TESTS (negotiable): Unchanged. The check compares the chosen option's key with the key of the correct option, and a right answer scores 1. Keep the existing test 1, where the student picks the correct option, expecting score 1 and the correct outcome. Add test 2, where the student picks a wrong option that is always shown on the variant (for example first(mcq_incorrect(ta))), expecting score 0 and the wrong outcome. Do not use a fixed distractor key, because the distractors shown vary by variant. Run all tests on every deployed seed and report any failure message exactly.
 
-FEEDBACK (negotiable): Unchanged. A right answer gets "Correct answer, well done." A wrong answer gets the generic message that restates the definition and shows the correct limit. No per-distractor branches this round. Silent marks: allowed.
+FEEDBACK (negotiable): Unchanged. A right answer gets "Correct answer, well done." A wrong answer gets the existing generic feedback, which restates the definition and shows the correct limit. Silent marks: allowed. The worked solution is unchanged. If the tests show a problem, fix the minimum needed and say what was fixed.
 
-PRT/QTEST SUGGESTIONS:
-- Keep test 1: the correct option, expecting score 1 and note prt1-1-T.
-- Add test 2: a wrong option that is always shown, picked as first(mcq_incorrect(ta)), expecting score 0 and note prt1-1-F. Do not use fixed distractor keys 2..6, because they are not shown on every variant.
-- Run all tests on every deployed seed and report any failures, with the engine's message, so we can see what the Guide saw.
-- Leave the question text, options and worked solution as they are. Only if a build shows options rendering badly, report it rather than fixing it silently.
+PRT/QTEST SUGGESTIONS: Test 2: pick an incorrect option that is shown, expecting score 0 and the wrong outcome note.
 
 REFERENCE POINTERS (optional):
 Authoring/Inputs/Multiple_choice_input.md
