@@ -18,13 +18,13 @@
 <p>The given improper integral is</p>
 
 <p>
-\(\displaystyle  I = \int_{@lower_lm@}^{{@upper_lm@}}{@fx@} \, dx. \)
+\(\displaystyle  I = \int_{{@lower_lm@}}^{{@upper_lm@}}{@fx@} \, dx. \)
 </p>
 
 <p>We will first evaluate whether the integral converges or diverges by finding the limit of the integral as \( t \to \infty \):</p>
 
 <p>
-\( \displaystyle I =  \int_{@lower_lm@}^{{@b@}}{@fx@} \, dx. \)
+\( \displaystyle I =  \int_{{@lower_lm@}}^{t}{@fx@} \, dx. \)
 </p>
 
 <p>The antiderivative of \(\displaystyle {@fx@}  \) is:</p>
@@ -161,9 +161,9 @@ ta_4:random_permutation([[ta_2, true],[ta_3, false],["Divergent and convergent",
       <autosimplify>1</autosimplify>
       <feedbackstyle>1</feedbackstyle>
       <feedbackvariables>
-        <text>/*node 1:checks for correct answers*/
+        <text>/*node 0:checks for correct answers*/
 
-/*node 2:Calculating the integral as F(a)-F(b) instead of F(b)-F(a)*/
+/*node 1:Calculating the integral as F(a)-F(b) instead of F(b)-F(a)*/
 mistake_1:int(fx,upper_lm, lower_lm) ;</text>
       </feedbackvariables>
       <node>
@@ -309,14 +309,13 @@ mistake_1:int(fx,upper_lm, lower_lm) ;</text>
     <deployedseed>977055744</deployedseed>
     <qtest>
       <testcase>1</testcase>
-      <description/>
       <testinput>
         <name>ans1</name>
-        <value>ta1</value>
+        <value>CT:{#ta_1#}</value>
       </testinput>
       <testinput>
         <name>ans2</name>
-        <value>first(mcq_correct(ta2))</value>
+        <value>CT:{#mcq_correct(ta_4)[1]#}</value>
       </testinput>
       <expected>
         <name>prt1</name>
@@ -331,5 +330,149 @@ mistake_1:int(fx,upper_lm, lower_lm) ;</text>
         <expectedanswernote>prt2-1-T</expectedanswernote>
       </expected>
     </qtest>
-  </question>
+  <qtest>
+  <testcase>2</testcase>
+  <description>The model answers</description>
+  <testinput>
+    <name>ans1</name>
+    <value>ta_1</value>
+  </testinput>
+  <testinput>
+    <name>ans2</name>
+    <value>CT:{#first(mcq_correct(ta_4))#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt1-1-T</expectedanswernote>
+  </expected>
+  <expected>
+    <name>prt2</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt2-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>3</testcase>
+  <description>ans1: 0 (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>0</value>
+  </testinput>
+  <testinput>
+    <name>ans2</name>
+    <value>CT:{#first(mcq_correct(ta_4))#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt1-2-F</expectedanswernote>
+  </expected>
+  <expected>
+    <name>prt2</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt2-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>4</testcase>
+  <description>ans1: its model answer plus 1 (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>ev(ta_1+1, simp)</value>
+  </testinput>
+  <testinput>
+    <name>ans2</name>
+    <value>CT:{#first(mcq_correct(ta_4))#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt1-2-F</expectedanswernote>
+  </expected>
+  <expected>
+    <name>prt2</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt2-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>5</testcase>
+  <description>ans1: its model answer times w (tried by the build)</description>
+  <testinput>
+    <name>ans1</name>
+    <value>ev(if is(ev(ta_1, simp) = 0) then w else (ta_1)*w, simp)</value>
+  </testinput>
+  <testinput>
+    <name>ans2</name>
+    <value>CT:{#first(mcq_correct(ta_4))#}</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt1-2-F</expectedanswernote>
+  </expected>
+  <expected>
+    <name>prt2</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt2-1-T</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>6</testcase>
+  <description>ans2: its first wrong option (tried by the build)</description>
+  <testinput>
+    <name>ans2</name>
+    <value>CT:{#first(mcq_incorrect(ta_4))#}</value>
+  </testinput>
+  <testinput>
+    <name>ans1</name>
+    <value>ta_1</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt1-1-T</expectedanswernote>
+  </expected>
+  <expected>
+    <name>prt2</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt2-1-F</expectedanswernote>
+  </expected>
+</qtest>
+<qtest>
+  <testcase>7</testcase>
+  <description>ans2: its last wrong option (tried by the build)</description>
+  <testinput>
+    <name>ans2</name>
+    <value>CT:{#last(mcq_incorrect(ta_4))#}</value>
+  </testinput>
+  <testinput>
+    <name>ans1</name>
+    <value>ta_1</value>
+  </testinput>
+  <expected>
+    <name>prt1</name>
+    <expectedscore>1.0000000</expectedscore>
+    <expectedpenalty>0.0000000</expectedpenalty>
+    <expectedanswernote>prt1-1-T</expectedanswernote>
+  </expected>
+  <expected>
+    <name>prt2</name>
+    <expectedscore>0.0000000</expectedscore>
+    <expectedpenalty>0.1000000</expectedpenalty>
+    <expectedanswernote>prt2-1-F</expectedanswernote>
+  </expected>
+</qtest>
+</question>
 </quiz>

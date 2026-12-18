@@ -47,3 +47,14 @@ Silent marks: allowed.
 PRT/QTEST SUGGESTIONS: (none)
 ```
 
+## Entry 3 — author · build round 1 (2026-12-18T10:12:08)
+
+**Reference files fetched:**
+- (none)
+
+```text
+STACK API check: PASSED after 1 attempt(s).
+Retriever gave the Author: Authoring/Potential_response_trees.md, Authoring/Answer_Tests/Grading_recipes.md, Authoring/CASText.md, Authoring/Inputs/Multiple_choice_input.md, STACK_question_admin/Testing.md
+Deviations reported: Fix 5 (replace the stored description) was not done. The output format has no description field, so I couldn't change it. The new text would be: "Improper integral of c/x^n from a to infinity: exact value and convergence verdict."
+```
+
