@@ -104,3 +104,12 @@ Retriever gave the Author: Authoring/Answer_Tests/Calculus.md, Authoring/Potenti
 Deviations reported: The title isn't one of the fields I can output, so I couldn't change it. It needs to become "Evaluate the Integral of an Exponential (e^(ax))" by hand or in the build. In test 4 I expect NODE2-T, not the reviewer's prt1-3-T. In these fields the "1/a missing" check is node 2, and node 3 is the e^x check.
 ```
 
+## Entry 7 — planner · review (2026-12-18T09:57:35)
+
+**Reference files fetched:**
+- (none)
+
+```text
+Review decision: APPROVE (keep_draft=True, plan_changed=False)
+```
+
