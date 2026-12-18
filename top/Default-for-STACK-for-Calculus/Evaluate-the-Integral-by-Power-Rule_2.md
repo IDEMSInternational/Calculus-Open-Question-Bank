@@ -82,3 +82,14 @@ STACK API check: PASSED after 2 attempt(s).
 Retriever gave the Author: Authoring/Answer_Tests/Calculus.md, Authoring/Potential_response_trees.md, Authoring/Answer_Tests/Grading_recipes.md, open:calculus/Default-for-STACK-for-Calculus/Find-the-antiderivative-of-a-Exponential-function, open:calculus/Default-for-STACK-for-Calculus/Iterated-Integrals-Question-1
 ```
 
+## Entry 5 — planner · review (2026-12-18T09:52:27)
+
+**Reference files fetched:**
+- (none)
+
+```text
+Review decision: REJECT (keep_draft=True, plan_changed=False)
+Qtest observation verdicts: test case 4 / PRT prt1: bug
+Feedback to Author: Grading is right (I checked e^(ax)+c ends on node 2, e^x+c on node 3, model answer and other forms score 1). Two fixes: (1) the title is still "Evaluate the Integral by Power Rule"; the plan says "Evaluate the Integral of an Exponential (e^(ax))". (2) Test case 4 enters rdm*p+c, which is the wrong input: its derivative is a²e^(ax), so it correctly falls through to the generic wrong-answer branch. The mistake "1/a missing" is p+c (e^(ax)+c), whose derivative is rdm*p. Change test 4's input to ev(p+c,simp), expecting score 0 and note prt1-3-T.
+```
+
