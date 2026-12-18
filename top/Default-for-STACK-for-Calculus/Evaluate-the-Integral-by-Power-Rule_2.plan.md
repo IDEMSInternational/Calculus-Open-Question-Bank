@@ -1,15 +1,10 @@
-GOAL (non-negotiable): Integrate e^(ax) for a negative whole number a, keeping the 1/a factor and the constant of integration. Title corrected from "Power Rule" to something like "Integral of e^(ax)".
-STRUCTURE (non-negotiable): Single part, one algebraic input ans1 (antiderivative including +c), one grading tree.
-RANDOMIZATION (negotiable): a drawn from -2..-7 (excluding none), variable x fixed. Same worked solution for all.
-ANSWER TESTS (negotiable): Full marks for any antiderivative equivalent to e^(ax)/a plus an arbitrary constant, in any letter or form (e.g. -e^(-3x)/3 + k, (1/-3)e^(-3x)+c). The model answer used for the comparison is the plain antiderivative WITHOUT +c (the displayed/teacher answer still shows +c); the grading must not depend on the model answer containing c. A correct antiderivative with the constant missing gets partial credit (0.5) with a hint, not zero and not full. Wrong constant forms (e.g. +1, +c^2) get no more than that partial credit.
-FEEDBACK (negotiable):
-- Correct: tick, "Correct answer".
-- e^(ax)/a with no constant: 0.5, "Your antiderivative is right, but don't forget the constant of integration + c."
-- e^(ax) (1/a missing; derivative a*e^(ax)): 0, hint that the integral of e^(ax) is e^(ax)/a + c.
-- e^x (a dropped entirely): 0, hint reworded: "you've ignored the coefficient a in the exponent".
-- Worked solution: derivative of e^(ax) is a e^(ax), so divide by a; display 1/a with the actual number in brackets/fraction form properly (-e^(-3x)/3, not 1/-3). Question note delimiters fixed (\( ... \)).
-PRT/QTEST SUGGESTIONS: model answer with +c; same with letter k; plain antiderivative without c (expect 0.5); e^(ax)+c (expect 0, 1/a hint); e^x+c (expect 0).
+GOAL (non-negotiable): The student finds an antiderivative of e^(a·x), a a negative whole number, keeping the 1/a factor and including a constant of integration.
+STRUCTURE (non-negotiable): Single part, one algebraic answer box, one grading tree. The title changes from "Power Rule" to "Integral of an exponential, e^(ax)".
+RANDOMIZATION (negotiable): a drawn from -2..-7 (was -3..-6), variable stays x. Worked solution unchanged in shape; the display of 1/a is fixed so negative a reads as -1/3, not 1/-3.
+ANSWER TESTS (negotiable): The grading target is the plain antiderivative e^(ax)/a with NO +c (this is the fix: the old target already contained +c, which broke the Int test). The input's model answer shown to students keeps +c. Any equivalent antiderivative with any constant letter scores 1. A correct antiderivative with no constant gets 0.5 with a hint (choice of mine; can be 0 or 1). Constant of integration must be present for full marks.
+FEEDBACK (negotiable): Correct: full marks. Missing +c: "Your antiderivative is right, but add the constant of integration + c." Wrong answers: e^(ax) (1/a missing, score 0, hint: the integral of e^(ax) is (1/a)e^(ax)+c, you seem to have forgotten dividing by a); e^x (coefficient ignored, score 0, hint reworded: you seem to have integrated as if the exponent were just x; the coefficient a must be accounted for). Worked solution: by inspection, derivative of e^(ax) is a e^(ax), so divide by a. Question note delimiters corrected.
+PRT/QTEST SUGGESTIONS: Test cases with expected scores: e^(ax)/a+c -> 1; e^(ax)/a+k -> 1; e^(ax)/a -> 0.5; e^(ax)+c -> 0; e^x+c -> 0; 0 -> 0.
 REFERENCE POINTERS (optional):
 Authoring/Answer_Tests/Calculus.md
-Authoring/Answer_Tests/Grading_recipes.md
+Authoring/Potential_response_trees.md
 ADDITIONAL LANGUAGES (optional): (none)
